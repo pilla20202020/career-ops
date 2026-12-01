@@ -1,0 +1,462 @@
+# Pipeline — Pending URLs
+
+Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
+
+## Pending
+
+- [ ] https://jobs.ashbyhq.com/temporal/109d72d0-e739-406c-87ae-b0f1f5ae7ade | Temporal | Senior Software Engineer, Observability | United States (Remote) · Canada (Remote) · Canada | 176000-231000 USD | posted: 2026-10-15
+- [ ] https://jobs.ashbyhq.com/temporal/15bf95f9-4589-42cf-b853-1f624aef77f2 | Temporal | Senior Software Engineer, Nexus Server | Seattle, Washington · Seattle · United States · San Francisco, California · Remote | 176000-231000 USD | posted: 2026-10-07
+- [ ] https://jobs.ashbyhq.com/temporal/a60877d2-e825-4e0f-9f36-230352a9f193 | Temporal | Senior Software Engineer, Cloud Capacity | United States (Remote) · San Francisco, California · United States | 176000-231000 USD | posted: 2026-10-13
+- [ ] https://jobs.ashbyhq.com/decagon/59330f7d-3489-40c1-bff1-60e95d56b112 | Decagon | Senior Software Engineer, Platform Security | San Francisco · United States · New York City · New York | 200000-400000 USD | posted: 2026-09-21
+- [ ] https://jobs.ashbyhq.com/decagon/9cf2db48-bfc8-4819-874c-785925bdfb86 | Decagon | Senior Software Engineer, Application Security | San Francisco · United States · New York City · New York | 200000-400000 USD | posted: 2026-09-21
+- [ ] https://jobs.ashbyhq.com/decagon/d6636cf6-7750-424a-90a3-7a79ac0c35ca | Decagon | Senior Software Engineer, Product | San Francisco · United States | 200000-400000 USD | posted: 2026-10-16
+- [ ] https://job-boards.eu.greenhouse.io/speechmatics/jobs/4990873101 | Speechmatics | Machine Learning Team Lead | Cambridge, England, United Kingdom | posted: 2026-10-02
+- [ ] https://job-boards.eu.greenhouse.io/speechmatics/jobs/4987568101 | Speechmatics | Senior Software Engineer – Front-End | London, England, United Kingdom | posted: 2026-09-25
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4740921005 | Glean | Software Engineer, Tech Lead, Admin Console | Mountain View, CA; San Francisco, CA | posted: 2026-10-06
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4742957005 | Glean | Tech Lead Manager, AI Evaluations | Mountain View, CA; San Francisco, CA | posted: 2026-10-12
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5434559008 | Anthropic | Staff / Senior Software Engineer, Security Fusion Platform | San Francisco, CA / New York City, NY / Seattle, WA | posted: 2026-09-29
+- [ ] https://jobs.ashbyhq.com/cohere/7e0e08ed-4b12-4aaa-8dda-ad6292992061 | Cohere | Senior Full-Stack Engineer, Cohere Dashboard | Toronto · Canada · Ottawa · Montreal · Remote | 230000-295000 CAD | posted: 2026-10-13
+- [ ] https://jobs.ashbyhq.com/langchain/b23ea9af-c6dc-40fa-86ce-75042b905173 | LangChain | Senior Backend Software Engineer, AI Observability & Evals Platform (LangSmith) | Boston, MA · Cambridge · United States · New York, NY · New York | posted: 2026-09-12
+- [ ] https://jobs.ashbyhq.com/langchain/20189c9d-f1af-4385-ae06-c3a6c7681ff0 | LangChain | Senior Backend Software Engineer, AI Observability & Evals Platform (NYC) | New York, NY · New York · United States | posted: 2026-10-08
+- [ ] https://coreweave.com/careers/job?4712385006&board=coreweave&gh_jid=4712385006 | Weights & Biases (CoreWeave) | Senior Software Engineer I | Bellevue, WA / Sunnyvale, CA / San Francisco, CA / Livingston, NJ / Manhattan, NY / Philadelphia, PA / Dallas, TX | posted: 2026-09-11
+- [ ] https://coreweave.com/careers/job?4719120006&board=coreweave&gh_jid=4719120006 | Weights & Biases (CoreWeave) | Senior Software Engineer II, Observability | Sunnyvale, CA | posted: 2026-10-07
+- [ ] https://coreweave.com/careers/job?4716496006&board=coreweave&gh_jid=4716496006 | Weights & Biases (CoreWeave) | Senior Software Engineer I, Security Infrastructure | New York, NY / Sunnyvale, CA | posted: 2026-09-25
+- [ ] https://coreweave.com/careers/job?4721908006&board=coreweave&gh_jid=4721908006 | Weights & Biases (CoreWeave) | Senior Software Engineer, Network Development | Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA | posted: 2026-10-14
+- [ ] https://coreweave.com/careers/job?4716488006&board=coreweave&gh_jid=4716488006 | Weights & Biases (CoreWeave) | Senior Software Engineer, PKI | New York, NY / Sunnyvale, CA | posted: 2026-09-25
+- [ ] https://jobs.ashbyhq.com/klue/ac2b512c-eb39-40f5-9d60-12d1a4fb5ae7 | Klue | Senior Software Engineer, DevOps & Security | Vancouver, British Columbia · Vancouver · Canada | 140000-195000 CAD | posted: 2026-09-18
+- [ ] https://jobs.ashbyhq.com/perk/0886cec5-7c09-40b3-8e61-455a9a7ea789 | Travelperk | Senior Software Engineer - Barcelona | Barcelona · Spain | posted: 2026-09-25
+- [ ] https://job-boards.greenhouse.io/getyourguide/jobs/8258427 | GetYourGuide | Senior Backend Engineer | Berlin | posted: 2026-10-06
+- [ ] https://job-boards.greenhouse.io/getyourguide/jobs/8264281 | GetYourGuide | Senior Software Engineer, Agentic Platform | Berlin | posted: 2026-10-19
+- [ ] https://job-boards.greenhouse.io/getyourguide/jobs/8034897 | GetYourGuide | Senior Software Engineer (Backend focused) | Berlin | posted: 2026-10-06
+- [ ] https://job-boards.greenhouse.io/getyourguide/jobs/8281836 | GetYourGuide | Senior Software Engineer (Backend focused) - User Platform | Berlin | posted: 2026-10-14
+- [ ] https://job-boards.greenhouse.io/contentful/jobs/8221365 | Contentful | Senior Software Engineer - Personalization (f/m/d) | Berlin, Germany | posted: 2026-09-21
+- [ ] https://n26.com/en-eu/careers/positions/8201489?gh_jid=8201489 | N26 | AFC Operations Team Lead - French Team | Madrid | posted: 2026-09-17
+- [ ] https://n26.com/en-eu/careers/positions/8305489?gh_jid=8305489 | N26 | AFCO Team Lead | Madrid | posted: 2026-10-23
+- [ ] https://n26.com/en-eu/careers/positions/8203617?gh_jid=8203617 | N26 | KYC Team Lead - EDD/ODD | Madrid | posted: 2026-09-17
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7989845003?gh_jid=7989845003 | Celonis | Senior Software Engineer | New York, US, New York | posted: 2026-09-24
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8000343003?gh_jid=8000343003 | Celonis | Senior Software Engineer - Engine Orchestration | Munich, Germany | posted: 2026-09-22
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7980155003?gh_jid=7980155003 | Celonis | Senior Software Engineer - Query Engine & Database Systems | Munich, Germany | posted: 2026-09-22
+- [ ] https://careers.hellofresh.com/global/en/job/8261153?gh_jid=8261153 | HelloFresh | Logistics Team Lead - all genders | København, Capital RegionDenmark, Denmark | posted: 2026-10-08
+- [ ] https://careers.hellofresh.com/global/en/job/8230805?gh_jid=8230805 | HelloFresh | People Technology Integrations Manager - Team Lead (All Genders) | Toronto, Ontario, Canada | posted: 2026-09-24
+- [ ] https://careers.hellofresh.com/global/en/job/8204585?gh_jid=8204585 | HelloFresh | Staff Backend Engineer, Customer Value Optimization | Toronto, Ontario, Canada | posted: 2026-09-15
+- [ ] https://careers.hellofresh.com/global/en/job/8213589?gh_jid=8213589 | HelloFresh | Team Lead, Display and Video Marketing | New York, NY, United States | posted: 2026-09-24
+- [ ] https://careers.hellofresh.com/global/en/job/8278570?gh_jid=8278570 | HelloFresh | Team Lead, Paid Search (All Genders) | Berlin, Berlin, Germany | posted: 2026-10-15
+- [ ] https://careers.hellofresh.com/global/en/job/8303169?gh_jid=8303169 | HelloFresh | Team Lead, SEO & GEO (all genders) | Berlin, Berlin, Germany | posted: 2026-10-26
+- [ ] https://careers.hellofresh.com/global/en/job/8240096?gh_jid=8240096 | HelloFresh | Warehouse Team lead | Mississauga, Ontario, Canada | posted: 2026-10-01
+- [ ] https://jobs.ashbyhq.com/photoroom/5dc9a4e6-f56d-40f7-a659-b57e1ea5d97d | Photoroom | Senior Backend Engineer - (Django) | Paris · France | posted: 2026-10-26
+- [ ] https://sumup.com/careers/positions/8789432002?gh_jid=8789432002 | SumUp | Record to Report Team Leader | Sofia, Bulgaria | posted: 2026-10-02
+- [ ] https://sumup.com/careers/positions/8827465002?gh_jid=8827465002 | SumUp | Senior Backend Engineer (Golang) - Payments Infrastructure | Sofia, Bulgaria | posted: 2026-09-21
+- [ ] https://sumup.com/careers/positions/8881640002?gh_jid=8881640002 | SumUp | Senior Backend Engineer (Kotlin) - Cards | Sofia, Bulgaria | posted: 2026-10-09
+- [ ] https://sumup.com/careers/positions/8690946002?gh_jid=8690946002 | SumUp | Senior Software Engineer | Florianópolis, Santa Catarina, Brazil; São Paulo, São Paulo, Brazil | posted: 2026-10-21
+- [ ] https://jobs.eu.lever.co/diabolocom/ec56319c-dc2d-48d1-b000-7e7a1200f0ab | Diabolocom | Stateful Services Team Lead (DBA) | Paris | posted: 2026-09-30
+- [ ] https://jobs.ashbyhq.com/wayve/ab085171-5815-4a63-bfe9-3bf4a09787b2 | Wayve | Technical Lead Manager, Synthetic Data | London, United Kingdom | posted: 2026-10-02
+- [ ] https://jobs.ashbyhq.com/wayve/25e804f4-e223-4dd4-ae7a-a718c1bb17cd | Wayve | Senior Software Engineer - Runtime Platform, Robot Software | London, United Kingdom | posted: 2026-10-05
+- [ ] https://jobs.ashbyhq.com/wayve/3ef8fd28-0831-44b8-b3db-deb18882aeec | Wayve | Senior Software Engineer, Data - AI Portal | London, United Kingdom | posted: 2026-10-06
+- [ ] https://jobs.ashbyhq.com/wayve/288c7b75-731a-43ae-86e1-720d4f4f12e3 | Wayve | Senior Software Engineer, Data and Orchestration | London, United Kingdom | posted: 2026-10-02
+- [ ] https://jobs.ashbyhq.com/wayve/5769c470-3752-4a00-b6d2-983cf892ed9e | Wayve | Senior Software Engineer, Reliability Engineer | Leonberg, Germany | posted: 2026-10-05
+- [ ] https://jobs.ashbyhq.com/wayve/bdf6686e-52e9-45b6-9cf3-3de9645a9b04 | Wayve | Tech Lead - Remote Assist, Robotaxi | London, United Kingdom | posted: 2026-10-04
+- [ ] https://jobs.ashbyhq.com/wayve/e457992b-17a7-44eb-8e08-0482a5632386 | Wayve | Tech Lead - Autonomy Performance, Robotaxi | London, United Kingdom | posted: 2026-10-09
+- [ ] https://jobs.ashbyhq.com/wayve/aa7ad033-e6a1-43ca-a77f-6faa025479c2 | Wayve | Senior Software Engineer - OS, Robot Software | Sunnyvale, California USA | 200000-250000 USD | posted: 2026-10-05
+- [ ] https://jobs.ashbyhq.com/wayve/2412075e-c64b-4633-aa6c-a912ced41b22 | Wayve | Senior Software Engineer - Platform Integration, Robot Software | Sunnyvale, California USA | 200000-250000 USD | posted: 2026-10-05
+- [ ] https://jobs.ashbyhq.com/wayve/4685cd5b-8ce8-40b2-80c7-ff9ad9bf35ee | Wayve | Senior Software Engineer, Fleet Management | Sunnyvale, California USA | 209700-238250 USD | posted: 2026-10-03
+- [ ] https://jobs.ashbyhq.com/wayve/2ac97a26-ca90-404b-8f23-6c4e5cc323cd | Wayve | Tech Lead Manager - ML Autonomy Performance | Sunnyvale, California USA | 370040-394900 USD | posted: 2026-10-13
+- [ ] https://jobs.ashbyhq.com/wayve/210d19ef-3b86-4a04-9d1c-622d456e33ce | Wayve | Principal Validation Tech Lead / Manager, L4 Driverless Autonomy | Sunnyvale, California USA | 276100-311400 USD | posted: 2026-10-21
+- [ ] https://jobs.ashbyhq.com/faculty/c001b5ff-c837-4432-8325-db4660b39735 | Faculty | Lead Software Engineer | London · United Kingdom | posted: 2026-10-02
+- [ ] https://jobs.ashbyhq.com/faculty/83c4f2b9-b323-4b00-85dc-f46a6d0e5672 | Faculty | Senior Software Engineer (Safety) | London · United Kingdom | posted: 2026-10-02
+- [ ] https://jobs.ashbyhq.com/faculty/843abdb0-ac39-40d9-a2eb-7b883e72ea8b | Faculty | Lead Software Engineer (Safety) | London · United Kingdom | posted: 2026-10-21
+- [ ] https://jobs.ashbyhq.com/lovable/2bad82d6-3fd0-42a2-afbf-f1e9511057d4 | Lovable | Forward Deployed Engineering Lead | New York City · United States · San Francisco · Boston | 241000-390500 USD | posted: 2026-10-23
+- [ ] https://shijigroup.zohorecruit.com/jobs/Careers/747697000005271627 | Shiji Group | Senior Backend Developer | Katowice, Slaskie, Poland | posted: 2026-09-29
+- [ ] https://jobs.ashbyhq.com/legora/b0dcbd44-38c5-46fc-aa9a-610fe881fc1c | Legora | Senior Backend Engineer - Platform Team | Malmö · Sweden | posted: 2026-09-16
+- [ ] https://jobs.ashbyhq.com/legora/3fcdc6ba-e35f-470e-823e-7c4563c933a2 | Legora | Senior Software Engineer | New York City · United States | 237000-320850 USD | posted: 2026-10-22
+- [ ] https://jobs.ashbyhq.com/legora/2ec4729a-82e2-4e7b-90d9-c9afb8e941bb | Legora | Senior Software Engineer - Platform Teams (Backend / Fullstack) | Stockholm HQ · Stockholm · Sweden | posted: 2026-10-07
+- [ ] https://jobs.ashbyhq.com/legora/8f22c5c0-a889-46ea-b4d1-3d7360694a01 | Legora | IT Engineering Lead - Stockholm | Stockholm HQ · Stockholm · Sweden | posted: 2026-10-08
+- [ ] https://jobs.ashbyhq.com/legora/850dadef-a62c-4f3c-9130-d528e2ef1a1e | Legora | GTM Team Lead - Iberia | Madrid · Spain | posted: 2026-10-12
+- [ ] https://jobs.ashbyhq.com/legora/cb6bc1c0-39f1-4c58-9f53-8e99378df719 | Legora | Team Lead, Executive Assistants | New York City · United States | 188000-216000 USD | posted: 2026-10-13
+- [ ] https://jobs.lever.co/pigment/5d8df189-1bc4-4e66-b429-ec7601e39593 | Pigment | AMER Central Solution Consulting Team Lead | US | posted: 2026-09-22
+- [ ] https://jobs.lever.co/pigment/6fb57c21-03fc-4b2a-b94e-993476874c55 | Pigment | CEMEA Solution Consulting Team Lead | Germany | posted: 2026-09-15
+- [ ] https://jobs.lever.co/pigment/d321c9e7-6488-4b59-9a20-ee4a65f810da | Pigment | SEMEA Solution Consulting Team Lead | Paris | posted: 2026-09-15
+- [ ] https://jobs.ashbyhq.com/corti/e603b4c0-b530-4278-853f-b4cab08da504 | Corti | Senior Backend Engineer, Audio Processing | Copenhagen, Denmark · Copenhagen | posted: 2026-10-21
+- [ ] https://jobs.lever.co/spotify/186b763a-2a61-4563-8813-ff6b40c9c8a7 | Spotify | Backend Engineer - Data Platform | Stockholm; London | posted: 2026-09-28
+- [ ] https://jobs.lever.co/spotify/80c3a1cd-3f98-49e5-88d1-b45fca349d7f | Spotify | Senior Backend Data Engineer – Content Intelligence | Stockholm; London | posted: 2026-09-22
+- [ ] https://jobs.lever.co/spotify/9f66e598-8587-4a57-8552-2cdb8672014a | Spotify | Senior Backend Engineer - Content Platform | London; Stockholm | posted: 2026-10-21
+- [ ] https://jobs.lever.co/spotify/e04833c0-9cff-4b5e-b217-91a3bcb57051 | Spotify | Senior Software Engineer | Toronto | posted: 2026-10-02
+- [ ] https://careers-en-nortal.icims.com/jobs/6534/senior-software-engineer-%28kotlin%2c-ai%29/job | Nortal | Senior Software Engineer (Kotlin, AI)
+- [ ] https://careers-en-nortal.icims.com/jobs/6529/php-engineer-%28drupal%29/job | Nortal | PHP Engineer (Drupal)
+- [ ] https://careers-en-nortal.icims.com/jobs/6458/senior-full-stack-engineer/job | Nortal | Senior Full Stack Engineer
+- [ ] https://jobs.ashbyhq.com/resend/c4c5eb8c-e6ac-49f5-9dc7-a68ce0948929 | Resend | Backend Engineer, MTA | Europe · Dublin · Ireland · Remote | posted: 2026-09-30
+- [ ] https://jobs.ashbyhq.com/resend/df2fe05d-87ca-4e87-a66d-50bb2c9c4859 | Resend | Backend Engineer | Americas · United States · Remote | posted: 2026-09-18
+- [ ] https://solid.jobs/o/s5l9fq8z/career-ops | apreel | Technical Lead | Warszawa
+- [ ] https://solid.jobs/o/cfx6wasa/career-ops | Blackbird | Python Senior / Team Lead Developer | Warszawa
+- [ ] https://solid.jobs/o/mo6txlr4/career-ops | Lumicode (Grupa Pentacomp) | Senior Fullstack Developer (PHP) | Warszawa
+- [ ] https://solid.jobs/o/7yyntfdp/career-ops | Lumicode (Grupa Pentacomp) | Senior Fullstack Developer (PHP, React) | Warszawa
+- [ ] https://solid.jobs/o/w68wsyv5/career-ops | Lumicode (Grupa Pentacomp) | Senior PHP Developer (Yii, Symfony) | Warszawa
+- [ ] https://solid.jobs/o/8ymql3r7/career-ops | apreel | Programista PHP (Laravel) | Gdańsk
+- [ ] https://solid.jobs/o/eh51k7tm/career-ops | TeamQuest | Mobile Fullstack Team Leader | Gdańsk
+- [ ] https://solid.jobs/o/mcnjqhze/career-ops | apreel | PHP Developer | Gdańsk
+- [ ] https://solid.jobs/o/4m6z1iwd/career-ops | Infolet | Technical Lead of Batch Management | Kraków
+- [ ] https://solid.jobs/o/dhs3bsev/career-ops | ITFS | Veeva Vault Tech Lead | Wrocław
+- [ ] https://solid.jobs/o/eb4xczxd/career-ops | Lumicode (Grupa Pentacomp) | Senior PHP Developer | Warszawa
+- [ ] https://solid.jobs/o/1g9zfa3q/career-ops | TeamQuest | PHP Developer | Gdańsk
+- [ ] https://solid.jobs/o/60hf4ttd/career-ops | TeamQuest | PHP (Symfony) Developer | Gdańsk
+- [ ] https://solid.jobs/o/rppimi4b/career-ops | ITFS | Senior Data Engineer/ Tech Lead | Wrocław
+- [ ] https://solid.jobs/o/vppv4tiu/career-ops | 1dea | Technical Lead (Solution Architect / Python / SQL / AWS) | Warszawa
+- [ ] https://solid.jobs/o/rjz9q6zf/career-ops | Dev4Hire | PHP Developer / Laravel | Warszawa
+- [ ] https://solid.jobs/o/d8j2mxht/career-ops | Blackbird | Senior PHP Backend Developer (Laravel) | Warszawa
+- [ ] https://solid.jobs/o/zmq9la2q/career-ops | TeamQuest | Programista PHP | Gdańsk
+- [ ] https://solid.jobs/o/gq1raet2/career-ops | Andersen Lab | Senior Backend Engineer Go (Identity & Access Management) | Warszawa
+- [ ] https://solid.jobs/o/j055q35h/career-ops | Andersen Lab | DevSecOps Architect / Technical Lead | Poland
+- [ ] https://solid.jobs/o/3zwn5ntt/career-ops | Infolet | Senior Backend Engineer | Kraków
+- [ ] https://solid.jobs/o/sb6gzdis/career-ops | ITFS | Technical Leader/Architekt Systemowy | Warszawa
+- [ ] https://solid.jobs/o/cj89ufqi/career-ops | GoRecruitment | Technical Lead - Power BI / Data / BI | Warszawa
+- [ ] https://solid.jobs/o/x97blxpy/career-ops | Click IT Group | IT Team Leader | Warszawa
+- [ ] https://solid.jobs/o/to7pwwn0/career-ops | 1dea | Senior Backend / Data Developer | Warszawa
+- [ ] https://solid.jobs/o/vjh6q0ym/career-ops | TeamQuest | PHP Developer (Symfony) | Gdańsk
+- [ ] https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Senior-Software-Engineer-for-AI-Machine-Learning-Group-ConMod-%28fmd%29-85053/1383233933/ | CARIAD (Volkswagen) | Senior Software Engineer for AI Machine Learning Group ConMod (f/m/d) | Ingolstadt
+- [ ] https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Valencia-Tech-Lead-V-46002/1387068533/ | CARIAD (Volkswagen) | Tech Lead | Valencia
+- [ ] https://careers.allianz.com/global/en/job/94959/Large-Loss-Repairs-Team-Leader | Allianz | Large Loss Repairs Team Leader | Brisbane, Queensland, Australia, 4000 | posted: 2026-10-11
+- [ ] https://careers.allianz.com/global/en/job/107884/IT-Support-Team-Lead | Allianz | IT Support Team Lead | Cairo, Egypt | posted: 2026-10-13
+- [ ] https://careers.allianz.com/global/en/job/93842/Technical-Lead-AWS-Devops-2442 | Allianz | Technical Lead/AWS Devops_2442 | Pune, Maharashtra, India | posted: 2026-10-16
+- [ ] https://careers.allianz.com/global/en/job/106972/AI-Tech-Lead-Data-Engineering-D3006 | Allianz | AI Tech Lead (Data Engineering)_D3006 | India | posted: 2026-09-28
+- [ ] https://careers.allianz.com/global/en/job/108401/Tribe-Technical-Lead-Cloud-Platform-m-f-d | Allianz | Tribe Technical Lead - Cloud Platform(m/f/d) | Bucharest, Bucuresti, Romania, ROU: 020339 | posted: 2026-10-19
+- [ ] https://careers.allianz.com/global/en/job/108609/Technical-Lead-D-3450 | Allianz | Technical Lead_D-3450 | Pune, Maharashtra, India, 411014 | posted: 2026-10-22
+- [ ] https://careers.allianz.com/global/en/job/107994/Legal-and-Technical-Lead | Allianz | Legal and Technical Lead | Darwin, Northern Territory, Australia, 800 | posted: 2026-10-20
+- [ ] https://careers.allianz.com/global/en/job/107868/Precertification-Team-Leader | Allianz | Precertification Team Leader | Cairo, Egypt | posted: 2026-10-22
+- [ ] https://careers.allianz.com/global/en/job/108602/Technical-Lead-D-3451 | Allianz | Technical Lead_D-3451 | Pune, Maharashtra, India, 411014 | posted: 2026-10-22
+- [ ] https://careers.allianz.com/global/en/job/108341/Team-Leader-Bancassurance-Contact-Center-RM-Support | Allianz | Team Leader - Bancassurance Contact Center, RM Support | Greece | posted: 2026-10-16
+- [ ] https://careers.allianz.com/global/en/job/106473/Platform-Engineering-Lead-Architecture-Reliability-Operations | Allianz | Platform Engineering Lead (Architecture, Reliability & Operations) | BARCELONA, Barcelona, Spain, 08005 | posted: 2026-09-18
+- [ ] https://careers.allianz.com/global/en/job/108595/Technical-Lead-AI-Developer-D-3451 | Allianz | Technical Lead_(AI Developer)D-3451 | Pune, Maharashtra, India, 411014 | posted: 2026-10-22
+- [ ] https://careers.allianz.com/global/en/job/104376/Technical-Lead-DevOps-Technologies-3188 | Allianz | Technical Lead(DevOps Technologies)_3188 | India | posted: 2026-10-16
+- [ ] https://careers.allianz.com/global/en/job/108022/Technical-Lead-Azure-Databricks-3417 | Allianz | Technical Lead Azure Databricks_3417 | Pune, Maharashtra, India | posted: 2026-10-13
+- [ ] https://careers.allianz.com/global/en/job/104839/Technical-Lead-Forward-Deployed-Engineer-3096 | Allianz | Technical Lead (Forward Deployed Engineer)_3096 | India | posted: 2026-10-16
+- [ ] https://jobs.bmwgroup.com/job/Team-Leader-Press-Shop/198698-en_US | BMW Group | Team Leader - Press Shop | Debrecen, HB, HUN, 4002 | posted: 2026-10-16
+- [ ] https://jobs.bmwgroup.com/job/Team-Leader-Paint-Shop-Night-shift/188051-en_US | BMW Group | Team Leader - Paint Shop - Night shift | Debrecen, HB, HUN, 4002 | posted: 2026-09-28
+- [ ] https://jobs.bmwgroup.com/job/Team-Leader-Body-Shop-Night-shift/188052-en_US | BMW Group | Team Leader - Body Shop - Night shift | Debrecen, HB, HUN, 4002 | posted: 2026-09-28
+- [ ] https://jobs.bmwgroup.com/job/Team-Leader-Energy-Module/153807-en_US | BMW Group | Team Leader - Energy Module | Debrecen, HB, HUN, 4002 | posted: 2026-09-28
+- [ ] https://jobs.bmwgroup.com/job/Team-Leader-Paint-Shop/156276-en_US | BMW Group | Team Leader - Paint Shop | Debrecen, HB, HUN, 4002 | posted: 2026-09-28
+- [ ] https://jobs.bmwgroup.com/job/Team-Leader-Body-Shop/132648-en_US | BMW Group | Team Leader - Body Shop | posted: 2026-09-28
+- [ ] https://jobs.bmwgroup.com/job/Team-Leader-Assembly/132647-en_US | BMW Group | Team Leader - Assembly | Debrecen, HB, HUN, 4002 | posted: 2026-09-28
+- [ ] https://jobs.bytedance.com/experienced/position/7688119398653086005/detail | ByteDance | Tech Lead Research Scientist, Physical AI Infra | 圣何塞 | posted: 2026-09-21
+- [ ] https://jobs.bytedance.com/experienced/position/7688118621004302645/detail | ByteDance | Tech Lead Engineer, Physical AI Infrastructure | 圣何塞 | posted: 2026-09-21
+- [ ] https://jobs.bytedance.com/experienced/position/7688119727111571717/detail | ByteDance | Tech Lead Engineer, Physical AI Infra | 西雅图 | posted: 2026-09-21
+- [ ] https://jobs.bytedance.com/experienced/position/7693724269037275397/detail | ByteDance | Quality Team Lead, GenAI & Emerging Products - Trust and Safety | 圣保罗 | posted: 2026-10-07
+- [ ] https://jobs.bytedance.com/experienced/position/7694052343470655797/detail | ByteDance | Senior Software Engineer, Distributed Storage | 圣何塞 | posted: 2026-10-07
+- [ ] https://jobs.bytedance.com/experienced/position/7699434757233199365/detail | ByteDance | Engineering Lead – Financial Products (Indonesia) - Global Payment | 雅加达 | posted: 2026-10-22
+- [ ] https://jobs.bytedance.com/experienced/position/7691492245258160437/detail | ByteDance | Senior Software Engineer, Storage Systems | 圣何塞 | posted: 2026-10-01
+- [ ] https://jobs.bytedance.com/experienced/position/7691467127262234933/detail | ByteDance | Senior Software Engineer, Linux Kernel | 圣何塞 | posted: 2026-09-30
+
+- [ ] https://larajobs.com/job/3949 | Evolution Collect, LLC | Senior Full Stack Software Engineer (PHP/Laravel) - US Only | Remote/USA | posted: 2026-10-25
+- [ ] https://larajobs.com/job/3946 | Trybe | Senior Laravel Developer | London, UK (Hybrid) | posted: 2026-10-19
+- [ ] https://larajobs.com/job/3945 | Eventhub GmbH | Senior Fullstack PHP/Laravel Developer – Remote (Europe/Berlin Time Zone) | Remote (Europe/Berlin Time Zone) | posted: 2026-10-13
+- [ ] https://larajobs.com/job/3940 | Resource Innovations | Senior Software Engineer | Remote/USA | posted: 2026-10-06
+- [ ] https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746 | Mitre Media | Tech Lead Full-Stack Rails Engineer | USA, Canada, USA timezones
+- [ ] https://weworkremotely.com/remote-jobs/tebra-senior-software-engineer | Tebra | Senior Software Engineer | Anywhere in the World | posted: 2026-10-25
+- [ ] https://weworkremotely.com/remote-jobs/oportun-senior-software-engineer-r14285 | Oportun | Senior Software Engineer (R14285) | Anywhere in the World | posted: 2026-10-24
+- [ ] https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer | Prospex CRM | Senior Software Engineer | Anywhere in the World | posted: 2026-10-22
+- [ ] https://weworkremotely.com/remote-jobs/duckduckgo-senior-backend-engineer | DuckDuckGo | Senior Backend Engineer | Anywhere in the World | posted: 2026-10-21
+- [ ] https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-11 | Proxify AB | Senior Backend Developer (Python) | Anywhere in the World | posted: 2026-10-19
+- [ ] https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-node-js-nest-js-4 | Proxify AB | Senior Backend Developer (Node.js / Nest.js) | Anywhere in the World | posted: 2026-10-19
+- [ ] https://jobicy.com/jobs/157121-senior-software-engineer-verification-platform-2 | Veriff | Senior Software Engineer - Verification Platform | Spain | posted: 2026-10-26
+- [ ] https://jobicy.com/jobs/157109-senior-software-engineer-product | RevenueCat | Senior Software Engineer, Product | EMEA, LATAM, Canada, USA | posted: 2026-10-26
+- [ ] https://jobicy.com/jobs/157102-senior-software-engineer-infrastructure-security-2 | Quora | Senior Software Engineer - Infrastructure Security | Canada, USA | posted: 2026-10-26
+- [ ] https://jobicy.com/jobs/157106-senior-backend-engineer-13 | RevenueCat | Senior Backend Engineer | EMEA, LATAM, Canada, USA | posted: 2026-10-26
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-software-engineer-klardaten-1137571 | Klardaten | Senior Software Engineer
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-software-engineer-sothebys-1137545 | Sothebyâs | Senior Software Engineer
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-rain-1137544 | Rain | Senior Backend Engineer
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ii-applied-ai-wrapbook-1137527 | Wrapbook | Senior Software Engineer II Applied AI
+- [ ] https://remoteOK.com/remote-jobs/remote-product-engineering-lead-tether-operations-limited-1137478 | Tether Operations Limited | Product Engineering Lead
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-build-ai-agents-salesforge-1137114 | Salesforge | Senior Backend Engineer Build AI Agents
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-software-engineer-case-execution-pivotal-health-1136795 | Pivotal Health | Senior Software Engineer Case Execution | New York City
+- [ ] https://nodesk.co/remote-jobs/ably-technical-lead-developer-experience/ | Ably | Technical Lead, Developer Experience | posted: 2026-10-22
+- [ ] https://nodesk.co/remote-jobs/nearform-tech-lead-python/ | Nearform | Tech Lead - Python | posted: 2026-10-22
+- [ ] https://jobspresso.co/job/senior-software-engineer-backend-kyc/ | Sardine | Senior Software Engineer, Backend – KYC | Canada | posted: 2026-10-26
+- [ ] https://jobspresso.co/job/senior-software-engineer-privacy/ | Mozilla | Senior Software Engineer, Privacy | Europe | posted: 2026-10-26
+- [ ] https://www.workingnomads.com/job/go/1938564/ | Lemon.io | Senior Full-stack PHP Developer | Europe, LATAM, APAC, the U.S., Canada
+- [ ] https://www.workingnomads.com/job/go/1925654/ | Proxify | Senior Backend Developer (Node.js / Nest.js) | Time zone: CET (+/- 3 hours)
+- [ ] https://www.workingnomads.com/job/go/1925652/ | Proxify | Senior Backend Developer (Python) | Time zone: CET (+/- 3 hours)
+- [ ] https://himalayas.app/companies/ox-security/jobs/senior-backend-engineer-platform-architecture-appsec-solution?utm_source=api | OX Security | Senior Backend Engineer (Platform & Architecture) - AppSec Solution | Armenia | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/distribusion-technologies-gmbh/jobs/engineering-team-lead-b2b-portal-all-genders?utm_source=api | Distribusion Technologies GmbH | Engineering Team Lead, B2B Portal (all genders) | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/revizto/jobs/senior-backend-developer?utm_source=api | Revizto | Senior Backend Developer | Armenia | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/atomic-hr/jobs/senior-software-engineer-storage-platform-remote?utm_source=api | Atomic HR | Senior Software Engineer — Storage Platform 🖥️⚙️ REMOTE | Mexico | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/fenix24/jobs/senior-software-engineer?utm_source=api | Fenix24 | Senior Software Engineer | United States | posted: 2026-10-26
+
+- [ ] https://jobs.ashbyhq.com/elevenlabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f | ElevenLabs | Full-Stack Engineer (Backend Leaning) | United Kingdom · Dublin · Ireland · United States · New York · New York City · Sofia · Bulgaria · Germany · Portugal · Poland · Warsaw · Madrid · Spain · Boston · Amsterdam · Netherlands · Remote | posted: 2026-10-07
+- [ ] https://jobs.ashbyhq.com/elevenlabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d | ElevenLabs | Full-Stack Engineer (Frontend Leaning) - Studio | Remote · United States · Poland · United Kingdom · Bulgaria | posted: 2026-10-22
+- [ ] https://jobs.ashbyhq.com/elevenlabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0 | ElevenLabs | Full-Stack Engineer (Backend Leaning) - Platform Engineering | Remote · Ireland · Europe · European Union · United States · Poland · United Kingdom | posted: 2026-10-14
+- [ ] https://jobs.ashbyhq.com/elevenlabs/e4e0450f-d139-4f8e-b210-2f326a680d90 | ElevenLabs | Full-Stack Engineer (Backend Leaning) - Payments Engineering | Remote · Ireland · Europe · European Union · United States · Poland · Warsaw · United Kingdom | posted: 2026-10-14
+- [ ] https://jobs.ashbyhq.com/elevenlabs/35813150-a851-4821-b732-a037b4e6c4fe | ElevenLabs | Full-Stack Engineer (Backend Leaning) - Creative Agents | Remote | posted: 2026-10-07
+- [ ] https://jobs.ashbyhq.com/elevenlabs/0b3a97d4-193c-4b47-9888-7ef5803ed945 | ElevenLabs | Full-Stack Engineer - Creative Agents | Remote | posted: 2026-10-07
+- [ ] https://jobs.ashbyhq.com/elevenlabs/3abf96ca-2937-4290-9d23-5208aece08b2 | ElevenLabs | Full-Stack Engineer - Ads Engine | United Kingdom · United States · Poland · Bulgaria · Remote | posted: 2026-10-26
+- [ ] https://jobs.ashbyhq.com/elevenlabs/108c99e6-ba2b-44a0-b830-7d535e14a152 | ElevenLabs | Full-Stack Engineer - ElevenAPI | United States · Dublin · Ireland · Bulgaria · Sofia · Germany · Portugal · Poland · Warsaw · Madrid · Spain · Amsterdam · Netherlands · Remote | posted: 2026-10-13
+- [ ] https://jobs.ashbyhq.com/elevenlabs/34dbe44c-9815-40b2-81f4-91c607fd84b2 | ElevenLabs | Full-Stack Engineer - ElevenCreative Enterprise | United Kingdom · United States · Poland · Bulgaria · Remote | posted: 2026-10-22
+- [ ] https://jobs.ashbyhq.com/elevenlabs/10e6475e-67ef-4621-8718-7b087c354651 | ElevenLabs | Full-Stack Engineer - Productions | Remote | posted: 2026-10-13
+- [ ] https://jobs.ashbyhq.com/temporal/a58b6b5f-204f-454d-9cd5-e8b2acc44b65 | Temporal | Senior Developer Success Engineer - East | United States (Remote) · Austin, Texas · Austin · United States · Dallas, Texas · Dallas · Boston, Massachusetts · Boston · Raleigh, North Carolina · Raleigh · New York, New York · New York | 144000-189000 USD | posted: 2026-09-17
+- [ ] https://jobs.ashbyhq.com/n8n/33e46e4f-85b9-49ca-a010-16586c118c50 | n8n | Senior Developer Advocate, US | United States · Remote | posted: 2026-09-29
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5369710008 | Anthropic | Staff+ Fullstack Software Engineer, Safeguards Engineering | San Francisco, CA / New York City, NY | posted: 2026-10-09
+- [ ] https://jobs.ashbyhq.com/langchain/ddf92275-1cc3-49c0-9f25-e8ded43b07f6 | LangChain | FullStack Engineer, AI Observability & Evals Platform (LangSmith) | San Francisco, CA · United States · Boston, MA · Cambridge · New York, NY · New York | posted: 2026-10-14
+- [ ] https://jobs.ashbyhq.com/langchain/e6d2bc1e-e0b9-4076-be01-ef8681863c01 | LangChain | Senior Fullstack Engineer, AI Observability & Evals Platform | Boston, MA · Cambridge · United States · New York, NY · New York | posted: 2026-09-12
+- [ ] https://jobs.ashbyhq.com/langchain/4beade3b-0bf2-4720-b553-0309880e22b4 | LangChain | Senior Fullstack Software Engineer, AI Observability & Evals Platform (NY) | San Francisco, CA · United States | posted: 2026-10-08
+- [ ] https://www.scandit.com/careers/job-description/?gh_jid=8276084 | Scandit | Full Stack Engineer - ID Scanning | Tampere | posted: 2026-10-13
+- [ ] https://sumup.com/careers/positions/8773687002?gh_jid=8773687002 | SumUp | Senior Fullstack Engineer - Localization | Berlin, Germany | posted: 2026-09-11
+- [ ] https://shijigroup.zohorecruit.com/jobs/Careers/747697000005271561 | Shiji Group | Fullstack Developer | Katowice, Silesian Voivodeship, Poland | posted: 2026-09-29
+- [ ] https://careers-en-nortal.icims.com/jobs/5846/full-stack-engineer/job | Nortal | Full Stack Engineer
+- [ ] https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091133 | Lemon.io | Senior React Full-stack Developer | Europe, USA, Canada, APAC
+- [ ] https://jobicy.com/jobs/157191-backend-engineer-knowledge-graph-rust | GitLab | Backend Engineer, Knowledge Graph (Rust) | Canada, USA | posted: 2026-10-26
+- [ ] https://www.workingnomads.com/job/go/1925629/ | Proxify | Senior Fullstack Developer (React.js / Node.js) | Time zone: CET (+/- 3 hours)
+- [ ] https://www.workingnomads.com/job/go/1925623/ | Proxify | Senior Python Developer (Fullstack, BE-Heavy) | CET (+/- 3 hours)
+- [ ] https://solid.jobs/o/zdr2ujyl/career-ops | apreel | Fullstack Engineer (Python & Azure) | Warszawa
+- [ ] https://solid.jobs/o/28ngzmkk/career-ops | 1dea | Fullstack Engineer (Python / React / Azure) | Warszawa
+- [ ] https://solid.jobs/o/3c7y737c/career-ops | apreel | Fullstack TypeScript Developer + Python | Warszawa
+- [ ] https://solid.jobs/o/21upm3fp/career-ops | apreel | Fullstack TypeScript Developer + Python (ML) | Warszawa
+- [ ] https://solid.jobs/o/rqmn4a7i/career-ops | apreel | Fullstack TypeScript Developer (Platform / DevOps) | Warszawa
+- [ ] https://solid.jobs/o/rjd3xgog/career-ops | TeamQuest | Fullstack Mobile Developer | Warszawa
+- [ ] https://solid.jobs/o/wvzbi2hw/career-ops | TeamQuest | Senior Fullstack Developer | Łódź
+- [ ] https://solid.jobs/o/n75pia70/career-ops | TeamQuest | Senior Fullstack Engineer (Symfony, Vue) | Poznań
+- [ ] https://solid.jobs/o/184ai7sn/career-ops | Verita HR | Senior Fullstack Golang Engineer | Kraków
+- [ ] https://solid.jobs/o/gro1hxsd/career-ops | DCG | Fullstack Engineer | Warszawa
+- [ ] https://solid.jobs/o/tvrno24t/career-ops | Infolet | Senior Developer Experience Engineer | Kraków
+- [ ] https://solid.jobs/o/kdvcf6j5/career-ops | TeamQuest | Senior Developer Fullstack | Łódź
+- [ ] https://solid.jobs/o/7rhbb08x/career-ops | TeamQuest | Starszy Programista Fullstack | Łódź
+- [ ] https://solid.jobs/o/c2kr0ecu/career-ops | ITFS | Senior Fullstack Python/AI Developer | Warszawa
+- [ ] https://solid.jobs/o/zvw35clb/career-ops | ITFS | Fullstack Developer | Warszawa
+- [ ] https://solid.jobs/o/3ktxdq59/career-ops | ITFS | Senior AWS Backend Developer | Wrocław
+- [ ] https://solid.jobs/o/b0by0exe/career-ops | ITFS | AWS Backend Developer | Wrocław
+- [ ] https://solid.jobs/o/u0sb85fa/career-ops | Andersen Lab | Fullstack Developer (Go/Angular) in the EU | Warszawa
+- [ ] https://solid.jobs/o/nydvd7ox/career-ops | TeamQuest | Senior Fullstack Developer (Angular, PostgreSQL, Python) | Łódź
+- [ ] https://solid.jobs/o/cktmp0l0/career-ops | Andersen Lab | Fullstack Developer (Angular/Node.JS) | Warszawa
+- [ ] https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Backend-developer-1200-246/1390016533/ | CARIAD (Volkswagen) | Backend developer | Lisboa
+- [ ] https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Fullstack-Developer-1200-246/1235118301/ | CARIAD (Volkswagen) | Fullstack Developer | Lisboa
+- [ ] https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Middle-Fullstack-Developer-1200-246/1397349533/ | CARIAD (Volkswagen) | Middle Fullstack Developer | Lisboa
+- [ ] https://jobs.volkswagen-group.com/Volkswagen-Group-Services/job/Lisboa-Full-Stack-Developer-1200-246/1412263133/ | CARIAD (Volkswagen) | Full Stack Developer | Lisboa
+- [ ] https://careers.allianz.com/global/en/job/106784/AI-Enabled-Full-Stack-Developer-3373 | Allianz | AI Enabled Full Stack Developer_3373 | Bangkok, Bangkok, Thailand, 10310 | posted: 2026-09-24
+- [ ] https://careers.allianz.com/global/en/job/107620/AI-Full-Stack-Engineer-Angular | Allianz | AI Full Stack Engineer (Angular) | Bangkok, Bangkok, Thailand, 10310 | posted: 2026-10-07
+- [ ] https://careers.allianz.com/global/en/job/107289/Fullstack-Developer-m-f-d | Allianz | Fullstack Developer (m/f/d) | BARCELONA, Barcelona, Spain, 08005 | posted: 2026-10-02
+- [ ] https://himalayas.app/companies/bright-vision-technologies/jobs/senior-backend-developer-5624097989?utm_source=api | Bright Vision Technologies | Senior Backend Developer | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/cardlytics-inc/jobs/principal-software-engineer-tech-lead-platform?utm_source=api | Cardlytics, Inc. | Principal Software Engineer, Tech Lead - Platform | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/asg-company/jobs/senior-software-engineer-solutions-architect?utm_source=api | ASG Company | Senior Software Engineer / Solutions Architect | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/atomic-hr/jobs/sr-full-stack-engineer-node-js-us-saas-startup-remote?utm_source=api | Atomic HR | Sr Full Stack Engineer- Node.JS 💻 - US SaaS startup 🚀🇺🇸 / Remote | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/alien-intellect/jobs/senior-software-engineer-8699633569?utm_source=api | Alien Intellect | Senior Software Engineer | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/tjx/jobs/technical-lead?utm_source=api | TJX | Technical Lead | Australia | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/vf-corporation/jobs/senior-developer-sourcing?utm_source=api | VF Corporation | Senior Developer, Sourcing | Brazil, Latvia | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/intuitive/jobs/senior-full-stack-engineer?utm_source=api | Intuitive | Senior Full Stack Engineer | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/pm-consulting/jobs/data-tech-lead?utm_source=api | PM Consulting | Data Tech Lead | Philippines | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/optios/jobs/senior-php-backend-developer-3489899377?utm_source=api | Optios | Senior PHP Backend Developer | Netherlands | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/guidehouse/jobs/full-stack-developer?utm_source=api | Guidehouse | Full Stack Developer | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/ams-accelerate-it/jobs/staff-backend-engineer?utm_source=api | AMS Accelerate IT | Staff Backend Engineer | Bhutan | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/ams-accelerate-it/jobs/senior-backend-engineer?utm_source=api | AMS Accelerate IT | Senior Backend Engineer | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/autodesk/jobs/senior-software-engineer?utm_source=api | Autodesk | Senior Software Engineer | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/accelerant/jobs/senior-software-engineer?utm_source=api | Accelerant | Senior Software Engineer | United Kingdom | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/digitalocean/jobs/senior-software-engineer-security-products?utm_source=api | DigitalOcean | Senior Software Engineer, Security Products | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/edgeq-technologies-private-limited/jobs/full-stack-developer-ai?utm_source=api | EdgeQ Technologies Private Limited | Full Stack Developer (AI) | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/humana/jobs/lead-software-engineer-nba-3269667776?utm_source=api | Humana | Lead Software Engineer - NBA | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/bright-vision-technologies/jobs/software-engineering-lead-2287816884?utm_source=api | Bright Vision Technologies | Software Engineering Lead | United States | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/hunt-st/jobs/senior-technical-lead-015-1273-8488806531?utm_source=api | Hunt St | Senior Technical Lead (015 - 1273) | Philippines | posted: 2026-10-26
+- [ ] https://himalayas.app/companies/alpaca/jobs/senior-full-stack-engineer-alpaca-connect?utm_source=api | Alpaca | Senior Full-Stack Engineer - Alpaca Connect | Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S. | posted: 2026-10-26
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5197211008 | Anthropic | Data Science Tech Lead Manager, Model Experience | New York City, NY; San Francisco, CA; Seattle, WA | posted: 2026-10-28
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5464493008 | Anthropic | Tech Lead Manager, Core Apps Data Scientist | New York City, NY; San Francisco, CA / New York City, NY; Seattle, WA | posted: 2026-10-27
+- [ ] https://careers.hellofresh.com/global/en/job/8331024?gh_jid=8331024 | HelloFresh | Senior Backend Product Engineer, Menu Operations | Toronto, Ontario, Canada | posted: 2026-10-28
+- [ ] https://sumup.com/careers/positions/8874454002?gh_jid=8874454002 | SumUp | Backend Engineer - Run & Grow | Sofia, Bulgaria | posted: 2026-10-07
+- [ ] https://sumup.com/careers/positions/8842256002?gh_jid=8842256002 | SumUp | Senior Backend Engineer - Run & Grow | Berlin, Germany | posted: 2026-09-24
+- [ ] https://jobs.ashbyhq.com/lovable/02109438-c0ea-4dc9-9262-41914b104307 | Lovable | Engineering Lead, Payments | Stockholm · Sweden | posted: 2026-10-28
+- [ ] https://careers-en-nortal.icims.com/jobs/6680/senior-python-full-stack-engineer/job | Nortal | Senior Python Full Stack Engineer
+- [ ] https://jobicy.com/jobs/157521-senior-software-engineer-data-platform | Algolia | Senior Software Engineer, Data Platform | France | posted: 2026-10-28
+- [ ] https://jobicy.com/jobs/157525-senior-software-engineer-ydb-team | Nebius | Senior Software Engineer (YDB Team) | Europe | posted: 2026-10-28
+- [ ] https://jobicy.com/jobs/157522-senior-software-engineer-agentic-search-web-rendering-chromium | Nebius | Senior Software Engineer (Agentic Search) – Web Rendering (Chromium) | Europe, Israel | posted: 2026-10-28
+- [ ] https://jobicy.com/jobs/157489-senior-backend-software-engineer | Headway.co | Senior Backend Software Engineer | USA | posted: 2026-10-28
+- [ ] https://jobicy.com/jobs/157485-senior-fullstack-software-engineer | Headway.co | Senior Fullstack Software Engineer | USA | posted: 2026-10-28
+- [ ] https://jobicy.com/jobs/157484-senior-fullstack-engineer-commerce-mission | ŌURA | Senior Fullstack Engineer, Commerce Mission | USA | posted: 2026-10-28
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-software-engineer-latam-wagmo-1137572 | Wagmo | Senior Software Engineer LATAM
+- [ ] https://weworkremotely.com/remote-jobs/vested-inc-senior-software-engineer-1 | Vested, Inc. | Senior Software Engineer | Anywhere in the World | posted: 2026-10-26
+- [ ] https://solid.jobs/o/ajipeun9/career-ops | ITFS | Programista Fullstack | Wrocław
+- [ ] https://solid.jobs/o/41a6knie/career-ops | DCG | Senior Fullstack Developer – Digital Banking | Warszawa
+- [ ] https://careers.allianz.com/global/en/job/108698/Technical-Lead-Devops-Engineer-3503 | Allianz | Technical Lead-Devops Engineer_3503 | Pune, Maharashtra, India | posted: 2026-10-27
+- [ ] https://careers.allianz.com/global/en/job/109034/Digital-Interactions-Tech-Lead-AI-Intent-Engineer-m-f-d | Allianz | Digital Interactions Tech Lead & AI Intent Engineer(m/f/d) | BARCELONA, Barcelona, Spain, 08005 | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/sigl-io/jobs/lead-php-engineer-5657807935?utm_source=api | SIGL:IO | Lead PHP Engineer | Poland | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/icorepioneer/jobs/php-developer?utm_source=api | iCore | PHP Developer | India | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/exceptionly/jobs/senior-php-backend-developer-x28-remote-colombia-x2f-brazil-x29-min-9235939986?utm_source=api | Exceptionly | Senior PHP Backend Developer &#x28;Remote, Colombia&#x2f; Brazil&#x29; - Min. &# | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/exceptionly/jobs/senior-fullstack-software-engineer-x28-remote-global-x29-min-x24-70k?utm_source=api | Exceptionly | Senior Fullstack Software Engineer &#x28;Remote, Global&#x29; - Min. &#x24;70k&# | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/zayo-group/jobs/senior-software-engineer-application-development?utm_source=api | Zayo Group | Senior Software Engineer - Application Development | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/gopro-consultancy-group-ltd/jobs/senior-full-stack-angular-x2f-nodejs-web-developer-full-remote-contractor-7690617489?utm_source=api | goPro Consultancy Group ltd. | Senior Full-Stack Angular &#x2f; NodeJS Web Developer - Full Remote - Contractor | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/caremore-health/jobs/data-engineering-lead?utm_source=api | CareMore Health | Data Engineering Lead | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/gopro-consultancy-group-ltd/jobs/x28-senior-x29-full-stack-developer-full-remote-1034274127?utm_source=api | goPro Consultancy Group ltd. | &#x28;Senior&#x29; Full-Stack Developer - Full Remote | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/college-board/jobs/lead-full-stack-engineer?utm_source=api | College Board | Lead Full Stack Engineer | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/gopro-consultancy-group-ltd/jobs/senior-mean-full-stack-developer-remote-6749280567?utm_source=api | goPro Consultancy Group ltd. | Senior MEAN Full-Stack Developer -Remote | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/ambry-genetics/jobs/senior-software-engineer-platform-engineering-remote-usa?utm_source=api | Ambry Genetics | Senior Software Engineer (Platform Engineering)-Remote, USA | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/g2i/jobs/senior-software-engineer-ai-training-united-states?utm_source=api | G2i | Senior Software Engineer, AI Training - United States | Canada, United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/humana/jobs/senior-software-engineer-workday?utm_source=api | Humana | Senior Software Engineer - Workday | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/ema/jobs/engineering-leader-3155291594?utm_source=api | Ema | Engineering Leader | United Kingdom | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/caspar-health/jobs/senior-software-engineer-all-identities-healthcare-integrations-4008038064?utm_source=api | Caspar Health | Senior Software Engineer (all identities) - Healthcare Integrations | Germany | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/mindera/jobs/fullstack-software-engineer-node-js-react?utm_source=api | Mindera | Fullstack Software Engineer (Node.js + React) | Brazil | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/sigl-io/jobs/senior-php-engineer?utm_source=api | SIGL:IO | Senior PHP Engineer | Turkey | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/m-kopa/jobs/senior-backend-engineer-mobility-8033516156?utm_source=api | M-KOPA | Senior Backend Engineer - Mobility | Ireland, Portugal, Spain, United Kingdom | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/jeeves/jobs/senior-backend-engineer?utm_source=api | Jeeves | Senior Backend Engineer | Canada | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/g2i/jobs/full-stack-developer-g2i-talent-pool?utm_source=api | G2i | Full Stack Developer - G2i Talent Pool | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/g2i/jobs/backend-developer-g2i-talent-pool?utm_source=api | G2i | Backend Developer - G2i Talent Pool | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/jewish-federation-of-detroit/jobs/dynamics-365-crm-technical-lead?utm_source=api | Jewish Federation of Detroit | Dynamics 365 CRM Technical Lead | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/bugcrowd/jobs/senior-full-stack-engineer?utm_source=api | Bugcrowd | Senior Full Stack Engineer | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/affirm/jobs/senior-software-engineer-backend-ai-platform-1344848622?utm_source=api | Affirm | Senior Software Engineer, Backend (AI Platform) | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/coinbase/jobs/senior-software-engineer?utm_source=api | Coinbase | Senior Software Engineer | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/upstart/jobs/senior-software-engineer-machine-learning-platform?utm_source=api | Upstart | Senior Software Engineer - Machine Learning Platform | United States | posted: 2026-10-28
+- [ ] https://himalayas.app/companies/productiv-team/jobs/backend-developer-2689844360?utm_source=api | Productiv Team | Backend Developer | Brazil | posted: 2026-10-28
+
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4749623005 | Glean | Tech Lead Manager, Product Growth | Mountain View, CA | posted: 2026-10-30
+- [ ] https://sumup.com/careers/positions/8926303002?gh_jid=8926303002 | SumUp | Senior Software Engineer (Golang) - Card Acquiring | Sofia, Bulgaria | posted: 2026-10-31
+- [ ] https://jobs.eu.lever.co/diabolocom/a29ad221-b75c-4a97-8f87-5d7e7abd409e | Diabolocom | Full Stack Developer | Paris | posted: 2026-10-19
+- [ ] https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165 | Fluence International, Inc. | Full-Stack Developer | Worldwide
+- [ ] https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph | GitLab | Backend Engineer, Knowledge Graph | Anywhere in the World | posted: 2026-10-31
+- [ ] https://jobicy.com/jobs/158260-full-stack-engineer-ai-platform | Thumbtack | Full-Stack Engineer, AI Platform | USA | posted: 2026-10-31
+- [ ] https://jobicy.com/jobs/158245-senior-software-engineer-middleware | ExtraHop | Senior Software Engineer / Middleware | USA | posted: 2026-10-31
+- [ ] https://jobicy.com/jobs/158238-senior-software-engineer-cloud | ExtraHop | Senior Software Engineer / Cloud | USA | posted: 2026-10-31
+- [ ] https://solid.jobs/o/1v9qa1f7/career-ops | GoRecruitment | Senior Fullstack Developer | Warszawa
+- [ ] https://solid.jobs/o/bw773dpu/career-ops | DCG | Senior Fullstack Developer | Warszawa
+- [ ] https://careers.allianz.com/global/en/job/109019/Full-stack-Developer | Allianz | Full stack Developer | Budapest, Hungary, 1087 | posted: 2026-10-29
+- [ ] https://careers.allianz.com/global/en/job/104624/Expert-FullStack-Developer | Allianz | Expert FullStack Developer | BARCELONA, Barcelona, Spain, 08005 | posted: 2026-10-30
+- [ ] https://careers.allianz.com/global/en/job/104376/Technical-Lead-IBM-i-DevOps-Technologies-3188 | Allianz | Technical Lead(IBM i + DevOps Technologies)_3188 | India | posted: 2026-10-29
+- [ ] https://himalayas.app/companies/bjak/jobs/lead-software-engineer-ai-email-app-6920670565?utm_source=api | Bjak | Lead Software Engineer, AI Email App | United States | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/bjak/jobs/technical-lead-3576969353?utm_source=api | Bjak | Technical Lead | Austria | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/bjak/jobs/engineering-lead-2416054292?utm_source=api | Bjak | Engineering Lead | Portugal | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/capintel/jobs/technical-lead-data?utm_source=api | CapIntel | Technical Lead, Data | Canada | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/bjak/jobs/backend-engineer-ai-agent-systems-9741599132?utm_source=api | Bjak | Backend Engineer, AI (Agent Systems) | United Kingdom | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer-team-lead?utm_source=api | SupplyHouse.com | QA Engineer Team Lead | India | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/inovcorp/jobs/programador-php-e-laravel?utm_source=api | Inovcorp | Programador PHP e Laravel | Brazil | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/bjak/jobs/lead-software-engineer-8782262725?utm_source=api | Bjak | Lead Software Engineer | Philippines | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/bjak/jobs/technical-lead-machine-learning-8922276725?utm_source=api | Bjak | Technical Lead, Machine Learning | United Kingdom | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/getcanopy/jobs/senior-full-stack-engineer-46880972?utm_source=api | Canopy | Senior Full Stack Engineer | United States | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/webcreek/jobs/senior-video-systems-ai-engineer-technical-lead?utm_source=api | Webcreek | Senior Video Systems & AI Engineer – Technical Lead | Brazil | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/gorilla-commerce/jobs/full-stack-developer?utm_source=api | Gorilla Commerce | Full Stack Developer | Philippines | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/bjak/jobs/engineering-lead-ai-email-app-8637668190?utm_source=api | Bjak | Engineering Lead, AI Email App | China | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/nvidia/jobs/senior-developer-relations-ai-security?utm_source=api | NVIDIA | Senior Developer Relations, AI - Security | Canada, United States | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/codest-ltd-company-no-12590542-vat-number-gb363431020/jobs/senior-fullstack-engineer-python-vue-js?utm_source=api | Codest Ltd. Company No. 12590542, VAT number: GB363431020 | Senior Fullstack Engineer (Python+Vue.js) | Poland | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/g2i/jobs/remote-full-stack-developer-g2i-talent-pool?utm_source=api | G2i | Remote Full Stack Developer - G2i Talent Pool | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/bjak/jobs/technical-lead-ai-email-app-3351775998?utm_source=api | Bjak | Technical Lead, AI Email App | South Korea | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/bjak/jobs/senior-backend-engineer-platform-integrations-3870608585?utm_source=api | Bjak | Senior Backend Engineer, Platform & Integrations | United Kingdom | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/bjak/jobs/full-stack-engineer-ai-systems-440143093?utm_source=api | Bjak | Full Stack Engineer, AI systems | United Kingdom | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/g2i/jobs/remote-python-senior-software-engineer-ai-training?utm_source=api | G2i | Remote Python Senior Software Engineer, AI Training | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/tista-science-and-technology-corporation/jobs/senior-lead-full-stack-developer?utm_source=api | TISTA Science and Technology Corporation | Senior Lead Full Stack Developer | United States | posted: 2026-11-01
+- [ ] https://himalayas.app/companies/nvidia/jobs/senior-software-engineer-cloud-platform-4142197463?utm_source=api | NVIDIA | Senior Software Engineer, Cloud Platform | Canada, United States | posted: 2026-11-01
+- [ ] https://jobs.bytedance.com/experienced/position/7701714566269487365/detail | ByteDance | AI质量Tech Lead - 经营管理与平台 | 北京/杭州 | posted: 2026-10-28
+
+- [ ] https://jobs.ashbyhq.com/temporal/c3995b2d-785e-4b05-b350-b7f3a8ae84e4 | Temporal | Senior Developer Success Engineer - Singapore | Singapore, Singapore · Singapore · Singapore (Remote) | 132000-173250 SGD | posted: 2026-11-04
+- [ ] https://jobs.ashbyhq.com/temporal/86db065f-0f55-4985-b0f1-ce6a5e75f622 | Temporal | Senior Software Engineer - Builder Platform | United States (Remote) · Vancouver, British Columbia · Vancouver · Canada · Toronto, Ontario · Toronto · Ottawa, Ontario · Ottawa | 176000-231000 USD | posted: 2026-11-03
+- [ ] https://jobs.ashbyhq.com/temporal/011bf96a-0e14-4b61-9fb9-b19ef6705a71 | Temporal | Senior Software Engineer, Cloud Applications | United States (Remote) | 176000-231000 USD | posted: 2026-11-06
+- [ ] https://jobs.ashbyhq.com/runpod/139e583c-021a-493f-bc65-49d6fdc3a042 | RunPod | Senior Full Stack Security Engineer (Application & Product) | Remote - USA · United States | posted: 2026-11-12
+- [ ] https://jobs.ashbyhq.com/runpod/b64a3935-931a-4b7f-9899-7ebe152164c5 | RunPod | Senior Software Engineer (Full-Stack) | Remote - USA · United States | posted: 2026-10-09
+- [ ] https://coreweave.com/careers/job?4729589006&board=coreweave&gh_jid=4729589006 | Weights & Biases (CoreWeave) | Senior Software Engineer II, Inference | Sunnyvale, CA / Bellevue, WA | posted: 2026-11-13
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5478799008 | Anthropic | Tech Lead Manager, Growth Data Science | San Francisco, CA / New York City, NY / Seattle, WA | posted: 2026-11-12
+- [ ] https://job-boards.greenhouse.io/hootsuite/jobs/8334041 | Hootsuite | Team Lead, Software Development | Ontario, British Columbia, Nova Scotia, New Brunswick, Alberta | posted: 2026-11-04
+- [ ] https://job-boards.greenhouse.io/hootsuite/jobs/8371708 | Hootsuite | Team Lead, Software Development | Bucharest, Romania | posted: 2026-11-10
+- [ ] https://careers.hellofresh.com/global/en/job/8280899?gh_jid=8280899 | HelloFresh | Senior Backend Engineer - Marketing Automation (all genders) | Berlin, Berlin, Germany | posted: 2026-10-22
+- [ ] https://careers.hellofresh.com/global/en/job/7921470?gh_jid=7921470 | HelloFresh | Senior Backend Product Engineer, Consumer | Toronto, Ontario, Canada | posted: 2026-11-12
+- [ ] https://sumup.com/careers/positions/8928909002?gh_jid=8928909002 | SumUp | Backend Engineer (Global Bank Tribe) | Florianópolis, Santa Catarina, Brazil; São Paulo, Brazil | posted: 2026-11-03
+- [ ] https://jobs.ashbyhq.com/legora/755f1a5c-1fb2-4924-b578-9bd52b55cf0d | Legora | Team Lead Legal Engineer, In-House - Paris | Paris · France | 65000-170000 EUR | posted: 2026-11-03
+- [ ] https://jobs.ashbyhq.com/legora/a6b0a76a-a225-49d0-97d0-0789dead360a | Legora | Team Lead Legal Engineering, Law-Firms - Paris | Paris · France | 65000-170000 EUR | posted: 2026-11-03
+- [ ] https://jobs.lever.co/spotify/9899871a-4307-4367-9f74-039569d7a650 | Spotify | Full Stack Engineer - Music | New York, NY | posted: 2026-10-02
+- [ ] https://jobs.lever.co/spotify/ac7b1bb0-2300-47a4-8d9d-f80e9392bd19 | Spotify | Fullstack Engineer - Backstage | Stockholm; London | posted: 2026-11-04
+- [ ] https://jobs.lever.co/spotify/4c0aa107-bdb7-4061-b2c7-be616e059340 | Spotify | Staff Backend Engineer - Content Platform | London; Stockholm | posted: 2026-11-05
+- [ ] https://careers-en-nortal.icims.com/jobs/6707/full-stack-developer/job | Nortal | Full Stack Developer
+- [ ] https://jobs.ashbyhq.com/pleo/b0bfaa65-1e60-4bcb-a5fc-9cdccb7541c8 | Pleo | Senior Backend Engineer (Data serving) | United Kingdom · Denmark · Portugal · Spain · Remote | posted: 2026-11-12
+- [ ] https://jobs.ashbyhq.com/supabase/985abb8d-cb2b-4f32-97d7-497e9f89e3ce | Supabase | Senior Developer Relations, Twitter Brand Rep | Remote, Global | posted: 2026-11-04
+- [ ] https://larajobs.com/job/3956 | Emergent 3 | Senior Full Stack Software Engineer (Remote) | Remote / USA | posted: 2026-11-13
+- [ ] https://larajobs.com/job/3955 | Hospitable | Product Engineer (Laravel - Remote) | Remote | posted: 2026-11-10
+- [ ] https://larajobs.com/job/3953 | Vaste | Laravel Developer | Remote UK | posted: 2026-11-08
+- [ ] https://larajobs.com/job/3952 | MailerLite | Tech Lead | Remote / EMEA | posted: 2026-11-06
+- [ ] https://weworkremotely.com/remote-jobs/halcyon-senior-backend-cloud-engineer | Halcyon | Senior Backend Cloud Engineer | USA Only | posted: 2026-11-09
+- [ ] https://jobicy.com/jobs/155311-senior-software-engineer-14 | RStudio | Senior Software Engineer | USA | posted: 2026-11-14
+- [ ] https://jobicy.com/jobs/155325-senior-software-engineer-observability | NetBox Labs | Senior Software Engineer, Observability | LATAM, USA | posted: 2026-11-14
+- [ ] https://jobicy.com/jobs/155302-senior-software-engineering-manager | Fanatics | Senior Software Engineering Manager | USA | posted: 2026-11-14
+- [ ] https://jobicy.com/jobs/149101-senior-software-engineer-backend-ai-agent-integrations | Cresta | Senior Software Engineer, Backend (AI Agent Integrations) | Canada | posted: 2026-11-14
+- [ ] https://jobicy.com/jobs/153088-senior-software-engineer-8 | Capital on Tap | Senior Software Engineer | Portugal | posted: 2026-11-14
+- [ ] https://jobicy.com/jobs/153093-team-lead-software-engineer | Capital on Tap | Team Lead Software Engineer | Portugal | posted: 2026-11-14
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-software-engineer-kubernetes-control-plane-buoyant-1137713 | Buoyant | Senior Software Engineer â Kubernetes Control Plane
+- [ ] https://remoteOK.com/remote-jobs/remote-tech-lead-ringbook-limited-1137673 | Ringbook Limited | Tech lead
+- [ ] https://solid.jobs/o/4kdj3wei/career-ops | Verita HR | Data and Reporting Senior Developer | Kraków
+- [ ] https://solid.jobs/o/vn1c3ghg/career-ops | Infolet | Senior Fullstack Developer | Kraków
+- [ ] https://solid.jobs/o/n1ropp0o/career-ops | Verita HR | Fullstack Developer (React, Node.js) | Kraków
+- [ ] https://solid.jobs/o/gv03moyo/career-ops | Verita HR | Python Backend Engineer | Kraków
+- [ ] https://solid.jobs/o/af0dytt2/career-ops | Verita HR | Data & Reporting Senior Developer | Kraków
+- [ ] https://solid.jobs/o/nnboxi6w/career-ops | ITFS | PHP Developer | Warszawa
+- [ ] https://solid.jobs/o/cwl7ant6/career-ops | Infolet | Fullstack Development Engineer | Kraków
+- [ ] https://solid.jobs/o/c8feya4n/career-ops | Infolet | Senior Fullstack Engineer – AI Solutions | Kraków
+- [ ] https://solid.jobs/o/z6w7glmf/career-ops | apreel | Technical Lead / Architekt Systemowy | Warszawa
+- [ ] https://careers.allianz.com/global/en/job/102382/Senior-Full-Stack-AI-Engineer | Allianz | Senior Full Stack AI Engineer | Bangkok, Bangkok, Thailand, 10310 | posted: 2026-10-20
+- [ ] https://careers.allianz.com/global/en/job/109045/Agile-Tribe-Technical-Lead-Allianz-Business-System-m-f-d | Allianz | Agile Tribe Technical Lead - Allianz Business System (m/f/d) | Wallisellen, Zurich, Switzerland, 8304 | posted: 2026-11-03
+- [ ] https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Backend-Engineer-Boutique-Store-%28T2-CC%29-%28fmd%29-85053/1452027633/ | CARIAD (Volkswagen) | Backend Engineer - Boutique Store - (T2-CC) (f/m/d) | Ingolstadt
+- [ ] https://himalayas.app/companies/bjak/jobs/full-stack-engineer-7752577756?utm_source=api | Bjak | Full Stack Engineer | Philippines | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/full-fibre-limited/jobs/senior-software-engineer-python-3218039372?utm_source=api | Full Fibre Limited | Senior Software Engineer (Python) | United Kingdom | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/caci-international-inc/jobs/suite-senior-developer-230901519?utm_source=api | CACI International Inc | Suite Senior Developer | United States | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/clera/jobs/founding-engineering-lead-873925160?utm_source=api | Clera | Founding Engineering Lead | United States | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/arctic-wolf/jobs/senior-software-developer-core-platform-services?utm_source=api | Arctic Wolf | Senior Software Developer - Core Platform Services | Canada | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/kearney-italia-inc/jobs/technical-lead-solution-architect-sme?utm_source=api | Kearney Italia, Inc. | Technical Lead / Solution Architect SME | United States | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/grafana-labs/jobs/senior-full-stack-engineer-experimentation-product-analytics-uk-remote?utm_source=api | Grafana Labs | Senior Full Stack Engineer / Experimentation - Product Analytics / UK / Remote | Germany, Ireland, Spain, Sweden, United Kingdom | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/sosafe/jobs/mid-level-fullstack-engineer-typescript-node-react?utm_source=api | SoSafe | Mid-level Fullstack Engineer (Typescript, Node, React) | Portugal | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/klar-technologies-gmbh/jobs/senior-backend-engineer-germany?utm_source=api | Klar Technologies GmbH | Senior Backend Engineer - Germany | Germany | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/sosafe/jobs/typescript-fullstack-engineer-backend-leaning?utm_source=api | SoSafe | Typescript Fullstack Engineer (Backend-leaning) | Portugal | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/live-nation-international/jobs/lead-software-engineer-tm1-reports-remote-united-kingdom?utm_source=api | Live Nation International | Lead Software Engineer - TM1 Reports (Remote, United Kingdom) | United Kingdom | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/iwoca/jobs/tech-lead-shared-backend-services?utm_source=api | iwoca | Tech Lead - Shared Backend Services | United Kingdom | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/ahead/jobs/senior-software-engineer-full-stack?utm_source=api | AHEAD | Senior Software Engineer - Full Stack | India | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/pindrop/jobs/senior-software-engineer-pulse-contract-position?utm_source=api | Pindrop | Senior Software Engineer, Pulse (Contract Position) | Ukraine | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/mozilla/jobs/senior-software-engineer-os-integration-5113112657?utm_source=api | Mozilla | Senior Software Engineer, OS Integration | Spain | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/innosphere-recruiting/jobs/senior-software-developer-pipeline-role?utm_source=api | Innosphere Recruiting | Senior Software Developer (Pipeline Role) | Canada | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/resilinc/jobs/senior-software-engineer-ew-ii?utm_source=api | Resilinc | Senior Software Engineer EW II | India | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/clover-health/jobs/engineering-lead-clinical-operations?utm_source=api | Clover Health | Engineering Lead, Clinical Operations | United States | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/kong/jobs/senior-software-engineer-kubernetes?utm_source=api | Kong | Senior Software Engineer - Kubernetes | Italy | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/parser/jobs/senior-full-stack-ai-engineer-6945104598?utm_source=api | Parser | Senior Full-Stack AI Engineer | Spain | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/genesys/jobs/senior-software-engineer-developer-experience?utm_source=api | Genesys | Senior Software Engineer - Developer Experience | India | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/bluesight/jobs/senior-software-engineer-340b?utm_source=api | Bluesight | Senior Software Engineer - 340B | United States | posted: 2026-11-14
+- [ ] https://himalayas.app/companies/awisee/jobs/backend-developer-python-data-ai?utm_source=api | AWISEE | Backend Developer (Python, Data & AI) | Vietnam | posted: 2026-11-14
+- [ ] https://jobs.bytedance.com/experienced/position/7696614591629412613/detail | ByteDance | Senior Software Engineer (Seed Model - Infrastructures - SRE) | 圣何塞 | posted: 2026-10-14
+
+- [ ] https://job-boards.eu.greenhouse.io/polyai/jobs/5036991101 | PolyAI | Senior Software Engineer - Runtime Team | London, United Kingdom | posted: 2026-11-16
+- [ ] https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096 | ElevenLabs | Full-Stack Engineer - ElevenMusic | Remote · Denmark · Poland · Warsaw · United Kingdom · Netherlands · France | posted: 2026-11-17
+- [ ] https://jobs.ashbyhq.com/temporal/af8d1e25-14b1-476d-a079-0d72cc5fdcd8 | Temporal | Senior Software Engineer, Reliability | United States (Remote) | 176000-231000 USD | posted: 2026-11-17
+- [ ] https://jobs.ashbyhq.com/temporal/a339af3a-0911-4f3e-b6ef-f5d362fc821a | Temporal | Senior Software Engineer, IAM | Seattle, Washington · Seattle · United States · Remote | 176000-231000 USD | posted: 2026-11-18
+- [ ] https://jobs.ashbyhq.com/decagon/97f14fcf-d8ff-41b2-9108-d35ddd9f595e | Decagon | Senior Software Engineer, Data Infrastructure | San Francisco · United States · New York City · New York | 200000-400000 USD | posted: 2026-11-23
+- [ ] https://jobs.ashbyhq.com/klue/661ebeaf-86b3-4805-a7db-af720dc5069e | Klue | Senior Software Engineer, AI | Toronto, Ontario · Toronto · Canada | 140000-195000 CAD | posted: 2026-11-30
+- [ ] https://job-boards.greenhouse.io/later/jobs/8912014002 | Later | Senior Software Engineer (Security Team) | Boston, MA; Vancouver, British Columbia, Canada | posted: 2026-10-23
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7791383003?gh_jid=7791383003 | Celonis | Engineering Leader | Bangalore, India | posted: 2026-11-22
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7791303003?gh_jid=7791303003 | Celonis | Senior Software Engineer | Bangalore, India | posted: 2026-11-22
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7978346003?gh_jid=7978346003 | Celonis | Senior Software Engineer - AI Agent Platform | Munich, Germany | posted: 2026-11-24
+- [ ] https://jobs.ashbyhq.com/forto/ca16863f-32da-4119-93d2-03632caf2b41 | Forto | Senior Backend Software Engineer - Shipment | Berlin · Germany | posted: 2026-11-18
+- [ ] https://apply.workable.com/j/2F83B48969 | Hugging Face | Senior Software Engineer, Bot Detection (Client-Side & Signals) - EMEA Remote | France | posted: 2026-11-20
+- [ ] https://apply.workable.com/j/2EC9909936 | Hugging Face | Senior Software Engineer, Bot Detection (Client-Side & Signals) - US Remote | New York, United States | posted: 2026-11-20
+- [ ] https://sumup.com/careers/positions/8821323002?gh_jid=8821323002 | SumUp | Senior Backend Engineer - Identity | Berlin, Germany | posted: 2026-11-19
+- [ ] https://sumup.com/careers/positions/8842348002?gh_jid=8842348002 | SumUp | Senior Software Engineer – Observability | Berlin, Germany | posted: 2026-11-26
+- [ ] https://jobs.ashbyhq.com/wayve/7706d2b1-2d19-4b88-b1ac-845e7ef17f3c | Wayve | Senior Software Engineer - Sensor Systems, Robot Software | Sunnyvale, California USA · Sunnyvale · United States | 200000-250000 USD | posted: 2026-11-19
+- [ ] https://careers.hellofresh.com/global/en/job/8395233?gh_jid=8395233 | HelloFresh | Senior Software Engineer \[OPERATIONS TECHNOLOGY\] | Toronto, Ontario, Canada | posted: 2026-11-24
+- [ ] https://jobs.ashbyhq.com/legora/cbc278ab-57d5-4009-a928-ca92f896517f | Legora | Senior Software Engineer - Product Engineering | Stockholm HQ · Stockholm · Sweden | posted: 2026-11-24
+- [ ] https://jobs.lever.co/spotify/ced2c220-6b5c-4e74-8e06-37d50985097c | Spotify | Backend Engineer - Data Infrastructure | New York, NY; Toronto | posted: 2026-11-05
+- [ ] https://jobs.lever.co/spotify/bcd66391-12eb-4b15-b938-2b5b844e4f2b | Spotify | Backend Engineer - Subscriptions | London; Stockholm | posted: 2026-11-18
+- [ ] https://jobs.lever.co/spotify/fb3f185c-961c-4b7b-a568-b42a37d66ead | Spotify | Senior Backend Engineer - Subscriptions | London | posted: 2026-11-19
+- [ ] https://careers-en-nortal.icims.com/jobs/6786/mid---senior-full-stack-software-engineer/job | Nortal | Mid / Senior Full Stack Software Engineer
+- [ ] https://larajobs.com/job/3958 | Feast &amp; Fettle | Senior Developer | Providence, RI | posted: 2026-11-25
+- [ ] https://larajobs.com/job/3959 | Founders Law | Lead Software Engineer | London, Greater London (Hybrid) | posted: 2026-11-24
+- [ ] https://shijigroup.zohorecruit.com/jobs/Careers/747697000007225014 | Shiji Group | Senior Backend Developer / B2B Contract | Katowice, Silesian Voivodeship, Poland | posted: 2026-11-24
+- [ ] https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering | Maven Clinic | Staff Software Engineer, Backend Engineering | Anywhere in the World | posted: 2026-12-01
+- [ ] https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada | Clover Health | Senior Software Developer (R&D) - Canada | Anywhere in the World | posted: 2026-12-01
+- [ ] https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering | Maven Clinic | Senior Software Engineer, Backend Engineering | Anywhere in the World | posted: 2026-11-30
+- [ ] https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans | Upstart | Senior Backend Software Engineer, Personal Loans | Anywhere in the World | posted: 2026-11-30
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333 | Truelogic Software | Senior Full-Stack Engineer (React/Next.js) - Media Production | Latin America
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332 | Truelogic Software | Senior Full-stack Engineer (Python/React) - Advertising | Latin America
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239 | Vultr | Senior Software Engineer, Cloud Networking | US Only
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238 | Truelogic Software | Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote | Latin America
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212 | 3Y Health | Senior Software Engineer | Canada Only
+- [ ] https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202 | Loopio Inc. | Senior Software Developer | Toronto
+- [ ] https://solid.jobs/o/164gs5o8/career-ops | Blackbird | GEN AI (Fullstack) | Warszawa
+- [ ] https://solid.jobs/o/b29hi523/career-ops | itMatch | Lead Backend Engineer | Kraków
+- [ ] https://solid.jobs/o/20ly0uoq/career-ops | 1dea | Fullstack Cloud Engineer | Warszawa
+- [ ] https://solid.jobs/o/15rp3p5q/career-ops | ITFS | Cloud Tech Lead (Cloud Security and Infrastructure Tech Lead) | Warszawa
+- [ ] https://solid.jobs/o/4oa48oee/career-ops | Infolet | Fullstack Developer | Kraków
+- [ ] https://careers.allianz.com/global/en/job/109077/Technical-Lead-SF-Succession-Management-3495 | Allianz | Technical Lead-SF Succession Management_3495 | Pune, Maharashtra, India, 411014 | posted: 2026-11-03
+- [ ] https://careers.allianz.com/global/en/job/109591/AI-Full-Stack-Engineer-SDM | Allianz | AI Full Stack Engineer - SDM | Bangkok, Bangkok, Thailand, 10310 | posted: 2026-11-16
+- [ ] https://careers.allianz.com/global/en/job/110303/Backend-Developer-m-f-d | Allianz | Backend Developer (m/f/d) | BARCELONA, Barcelona, Spain, 08005 | posted: 2026-11-18
+- [ ] https://himalayas.app/companies/manara/jobs/rockstar-fullstack-developer?utm_source=api | Manara | Rockstar Fullstack Developer | Afghanistan, Albania, Algeria, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Austria, Azerbaijan, Bahamas, Bahrain, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Canada, Cayman Islands, Central African Republic, Chad, Chile, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Moldova, Monaco, Montenegro, Montserrat, Morocco, Mozambique, Namibia, Netherlands, Nicaragua, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Georgia and the South Sandwich Islands, South Sudan, Spain, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands | posted: 2026-12-01
+- [ ] https://himalayas.app/companies/iwoca/jobs/backend-engineer-acquisition-technology-2059968988?utm_source=api | iwoca | Backend Engineer - Acquisition Technology | United Kingdom | posted: 2026-12-01
+- [ ] https://himalayas.app/companies/plooto/jobs/senior-backend-engineer-598142713?utm_source=api | Plooto | Senior Backend Engineer | Canada | posted: 2026-12-01
+- [ ] https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent?utm_source=api | Mercor | Backend Engineer - AI Coding Agent | Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam | posted: 2026-12-01
+- [ ] https://himalayas.app/companies/mercor/jobs/backend-developer-fully-remote-upto-85-hr-4751343325?utm_source=api | Mercor | Backend Developer - Fully Remote / Upto $85/hr | Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam | posted: 2026-12-01
+- [ ] https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr-7735526617?utm_source=api | Mercor | Full Stack Engineer - Fully Remote / Upto $130/hr | Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam | posted: 2026-12-01
+- [ ] https://himalayas.app/companies/nagarro/jobs/staff-engineer-php-lavavel?utm_source=api | Nagarro | Staff Engineer, PHP Lavavel | India | posted: 2026-11-30
+- [ ] https://jobs.bmwgroup.com/job/Expert%2C-Sales-Steering-B2C%2C-Technical-Lead/198669-de_DE | BMW Group | Expert, Sales Steering B2C, Technical Lead | AUT, / Salzburg, AUT, | posted: 2026-11-02
+- [ ] https://jobs.bytedance.com/experienced/position/7710187250387454261/detail | ByteDance | Fullstack Software Engineer - Global Payment | 雅加达 | posted: 2026-11-20
+
+## Processed

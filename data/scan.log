@@ -1,0 +1,386 @@
+'""' is not recognized as an internal or external command,
+operable program or batch file.
+'""' is not recognized as an internal or external command,
+operable program or batch file.
+Scanning 93 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
+[21:14:59] scan: 25/94 sources done
+[21:15:02] scan: 50/94 sources done
+[21:15:05] scan: 75/94 sources done
+[21:16:03] scan: 94/94 sources done
+
+::career-ops:scan-summary::
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-10-26
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     93
+Job boards scanned:    1
+Total jobs found:      14489
+Filtered by title:     14138 removed
+Filtered by age:       196 removed
+Duplicates:            16 skipped
+New offers added:      139
+Agent/WebSearch handoff: 22 companies not handled by zero-token providers
+  • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
+  • LivePerson (websearch) — site:liveperson.com/careers OR "liveperson" "Solutions" OR "AI" site:job-boards.greenhouse.io
+  • Talkdesk (websearch) — site:talkdesk.com/careers "AI" OR "Solutions Architect" OR "AI Engineer"
+  • Twilio (websearch) — site:jobs.twilio.com "AI" OR "Voice" "Solutions" OR "Architect"
+  • Dialpad (websearch) — "dialpad" "AI" "Solutions" OR "Engineer" site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com
+  • Gong (websearch) — site:gong.io/careers "AI" OR "Solutions" OR "Architect"
+  • Genesys (websearch) — site:genesys.com/careers "AI" "Solutions Architect" OR "AI Engineer"
+  • Salesforce (websearch) — site:careers.salesforce.com "Forward Deployed" OR "AI Engineer" OR "Agentforce"
+  • Langfuse (websearch) — "langfuse" careers OR jobs "engineer" OR "solutions"
+  • Cognigy (websearch) — "cognigy" careers "AI" OR "Solutions" OR "Engineer"
+  • Make.com (Celonis) (websearch) — site:make.com/en/careers OR "make.com" "engineer" OR "solutions" site:jobs.ashbyhq.com
+  • Factorial (websearch) — site:careers.factorialhr.com
+  • Revolut (websearch) — site:revolut.com/careers "Java" OR "Backend" OR "Platform" OR "Engineer"
+  • Klarna (websearch) — site:klarna.com/careers "Engineer" OR "Backend" OR "Platform"
+  • Bosch (websearch) — site:jobs.bosch.com "Java" OR "Backend" OR "Cloud"
+  • Shopify (websearch) — site:shopify.com/careers OR site:shopify.com/careers/* "Engineer" OR "Backend" OR "Platform"
+  • Aiven (websearch) — site:aiven.io/careers "Engineer" OR "Backend" OR "Platform"
+  • Zendesk (websearch) — site:careers.zendesk.com "Engineer" OR "Backend" OR "Platform"
+  • MessageBird (websearch) — site:bird.com/careers "Engineer" OR "Backend" OR "Platform"
+  • Tiqets (websearch) — site:tiqets.com/jobs "Engineer" OR "Backend" OR "Platform"
+  • Zep AI (websearch) — "Zep" "Forward Deployed" OR "Developer Relations" OR "Founding" site:workatastartup.com OR site:getzep.com
+  • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
+🟡 6 target(s) live but empty: Mistral AI, Qonto, Lakera, Bolt, Toggl, Doist
+
+New offers:
+  + Temporal | Senior Software Engineer, Observability | United States (Remote) · Canada (Remote) · Canada
+  + Temporal | Senior Software Engineer, Nexus Server | Seattle, Washington · Seattle · United States · San Francisco, California · Remote
+  + Temporal | Senior Software Engineer, Cloud Capacity | United States (Remote) · San Francisco, California · United States
+  + Decagon | Senior Software Engineer, Platform Security | San Francisco · United States · New York City · New York
+  + Decagon | Senior Software Engineer, Application Security | San Francisco · United States · New York City · New York
+  + Decagon | Senior Software Engineer, Product | San Francisco · United States
+  + Speechmatics | Machine Learning Team Lead | Cambridge, England, United Kingdom
+  + Speechmatics | Senior Software Engineer – Front-End | London, England, United Kingdom
+  + Glean | Software Engineer, Tech Lead, Admin Console | Mountain View, CA; San Francisco, CA
+  + Glean | Tech Lead Manager, AI Evaluations | Mountain View, CA; San Francisco, CA
+  + Anthropic | Staff / Senior Software Engineer, Security Fusion Platform | San Francisco, CA | New York City, NY | Seattle, WA
+  + Cohere | Senior Full-Stack Engineer, Cohere Dashboard | Toronto · Canada · Ottawa · Montreal · Remote
+  + LangChain | Senior Backend Software Engineer, AI Observability & Evals Platform (LangSmith) | Boston, MA · Cambridge · United States · New York, NY · New York
+  + LangChain | Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)   | New York, NY · New York · United States
+  + Weights & Biases (CoreWeave) | Senior Software Engineer I | Bellevue, WA / Sunnyvale, CA / San Francisco, CA / Livingston, NJ / Manhattan, NY / Philadelphia, PA / Dallas, TX
+  + Weights & Biases (CoreWeave) | Senior Software Engineer II, Observability | Sunnyvale, CA
+  + Weights & Biases (CoreWeave) | Senior Software Engineer I, Security Infrastructure | New York, NY / Sunnyvale, CA
+  + Weights & Biases (CoreWeave) | Senior Software Engineer, Network Development | Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA
+  + Weights & Biases (CoreWeave) | Senior Software Engineer, PKI | New York, NY / Sunnyvale, CA
+  + Klue | Senior Software Engineer, DevOps & Security | Vancouver, British Columbia · Vancouver · Canada
+  + Travelperk | Senior Software Engineer - Barcelona | Barcelona · Spain
+  + GetYourGuide | Senior Backend Engineer | Berlin
+  + GetYourGuide | Senior Software Engineer, Agentic Platform | Berlin
+  + GetYourGuide | Senior Software Engineer (Backend focused) | Berlin
+  + GetYourGuide | Senior Software Engineer (Backend focused) - User Platform | Berlin
+  + Contentful | Senior Software Engineer - Personalization (f/m/d) | Berlin, Germany
+  + N26 | AFC Operations Team Lead - French Team | Madrid
+  + N26 | AFCO Team Lead | Madrid
+  + N26 | KYC Team Lead - EDD/ODD | Madrid
+  + Celonis | Senior Software Engineer | New York, US, New York
+  + Celonis | Senior Software Engineer - Engine Orchestration | Munich, Germany
+  + Celonis | Senior Software Engineer - Query Engine & Database Systems | Munich, Germany
+  + HelloFresh | Logistics Team Lead - all genders | København, Capital RegionDenmark, Denmark
+  + HelloFresh | People Technology Integrations Manager - Team Lead (All Genders) | Toronto, Ontario, Canada
+  + HelloFresh | Staff Backend Engineer, Customer Value Optimization | Toronto, Ontario, Canada
+  + HelloFresh | Team Lead, Display and Video Marketing | New York, NY, United States
+  + HelloFresh | Team Lead, Paid Search (All Genders) | Berlin, Berlin, Germany
+  + HelloFresh | Team Lead, SEO & GEO (all genders)  | Berlin, Berlin, Germany
+  + HelloFresh | Warehouse Team lead | Mississauga, Ontario, Canada
+  + Photoroom | Senior Backend Engineer - (Django) | Paris · France
+  + SumUp | Record to Report Team Leader | Sofia, Bulgaria
+  + SumUp | Senior Backend Engineer (Golang) - Payments Infrastructure | Sofia, Bulgaria
+  + SumUp | Senior Backend Engineer (Kotlin) - Cards | Sofia, Bulgaria
+  + SumUp | Senior Software Engineer | Florianópolis, Santa Catarina, Brazil; São Paulo, São Paulo, Brazil
+  + Diabolocom | Stateful Services Team Lead (DBA) | Paris
+  + Wayve | Technical Lead Manager, Synthetic Data  | London, United Kingdom
+  + Wayve | Senior Software Engineer - Runtime Platform, Robot Software | London, United Kingdom
+  + Wayve | Senior Software Engineer, Data - AI Portal | London, United Kingdom
+  + Wayve | Senior Software Engineer, Data and Orchestration | London, United Kingdom
+  + Wayve | Senior Software Engineer, Reliability Engineer | Leonberg, Germany
+  + Wayve | Tech Lead - Remote Assist, Robotaxi | London, United Kingdom
+  + Wayve | Tech Lead - Autonomy Performance, Robotaxi | London, United Kingdom
+  + Wayve | Senior Software Engineer - OS, Robot Software | Sunnyvale, California USA
+  + Wayve | Senior Software Engineer - Platform Integration, Robot Software | Sunnyvale, California USA
+  + Wayve | Senior Software Engineer, Fleet Management  | Sunnyvale, California USA
+  + Wayve | Tech Lead Manager - ML Autonomy Performance | Sunnyvale, California USA
+  + Wayve | Principal Validation Tech Lead / Manager, L4 Driverless Autonomy | Sunnyvale, California USA
+  + Faculty | Lead Software Engineer | London · United Kingdom
+  + Faculty | Senior Software Engineer (Safety)   | London · United Kingdom
+  + Faculty | Lead Software Engineer (Safety)  | London · United Kingdom
+  + Lovable | Forward Deployed Engineering Lead | New York City · United States · San Francisco · Boston
+  + Shiji Group | Senior Backend Developer | Katowice, Slaskie, Poland
+  + Legora | Senior Backend Engineer  - Platform Team  | Malmö · Sweden
+  + Legora | Senior Software Engineer | New York City · United States
+  + Legora | Senior Software Engineer - Platform Teams (Backend / Fullstack) | Stockholm HQ · Stockholm · Sweden
+  + Legora | IT Engineering Lead - Stockholm | Stockholm HQ · Stockholm · Sweden
+  + Legora | GTM Team Lead - Iberia | Madrid · Spain
+  + Legora | Team Lead, Executive Assistants  | New York City · United States
+  + Pigment | AMER Central Solution Consulting Team Lead | US
+  + Pigment | CEMEA Solution Consulting Team Lead | Germany
+  + Pigment | SEMEA Solution Consulting Team Lead | Paris
+  + Corti | Senior Backend Engineer, Audio Processing  | Copenhagen, Denmark · Copenhagen
+  + Spotify | Backend Engineer - Data Platform | Stockholm; London
+  + Spotify | Senior Backend Data Engineer – Content Intelligence | Stockholm; London
+  + Spotify | Senior Backend Engineer - Content Platform | London; Stockholm
+  + Spotify | Senior Software Engineer | Toronto
+  + Nortal | Senior Software Engineer (Kotlin, AI) | N/A
+  + Nortal | PHP Engineer (Drupal) | N/A
+  + Nortal | Senior Full Stack Engineer | N/A
+  + Resend | Backend Engineer, MTA | Europe · Dublin · Ireland · Remote
+  + Resend | Backend Engineer | Americas · United States · Remote
+  + apreel | Technical Lead | Warszawa
+  + Blackbird | Python Senior / Team Lead Developer | Warszawa
+  + Lumicode (Grupa Pentacomp) | Senior Fullstack Developer (PHP) | Warszawa
+  + Lumicode (Grupa Pentacomp) | Senior Fullstack Developer (PHP, React) | Warszawa
+  + Lumicode (Grupa Pentacomp) | Senior PHP Developer (Yii, Symfony) | Warszawa
+  + apreel | Programista PHP (Laravel) | Gdańsk
+  + TeamQuest | Mobile Fullstack Team Leader | Gdańsk
+  + apreel | PHP Developer | Gdańsk
+  + Infolet | Technical Lead of Batch Management | Kraków
+  + ITFS | Veeva Vault Tech Lead | Wrocław
+  + Lumicode (Grupa Pentacomp) | Senior PHP Developer | Warszawa
+  + TeamQuest | PHP Developer | Gdańsk
+  + TeamQuest | PHP (Symfony) Developer | Gdańsk
+  + ITFS | Senior Data Engineer/ Tech Lead | Wrocław
+  + 1dea | Technical Lead (Solution Architect | Python | SQL | AWS) | Warszawa
+  + Dev4Hire | PHP Developer / Laravel | Warszawa
+  + Blackbird | Senior PHP Backend Developer (Laravel) | Warszawa
+  + TeamQuest | Programista PHP | Gdańsk
+  + Andersen Lab | Senior Backend Engineer Go (Identity & Access Management) | Warszawa
+  + Andersen Lab | DevSecOps Architect / Technical Lead | Poland
+  + Infolet | Senior Backend Engineer | Kraków
+  + ITFS | Technical Leader/Architekt Systemowy | Warszawa
+  + GoRecruitment | Technical Lead - Power BI | Data / BI | Warszawa
+  + Click IT Group | IT Team Leader | Warszawa
+  + 1dea | Senior Backend / Data Developer | Warszawa
+  + TeamQuest | PHP Developer (Symfony) | Gdańsk
+  + CARIAD (Volkswagen) | Senior Software Engineer for AI Machine Learning Group ConMod (f/m/d) | Ingolstadt
+  + CARIAD (Volkswagen) | Tech Lead | Valencia
+  + Allianz | Large Loss Repairs Team Leader | Brisbane, Queensland, Australia, 4000
+  + Allianz | IT Support Team Lead | Cairo, Egypt
+  + Allianz | Technical Lead/AWS Devops_2442 | Pune, Maharashtra, India
+  + Allianz | AI Tech Lead (Data Engineering)_D3006 | India
+  + Allianz | Tribe Technical Lead - Cloud Platform(m/f/d) | Bucharest, Bucuresti, Romania, ROU: 020339
+  + Allianz | Technical Lead_D-3450 | Pune, Maharashtra, India, 411014
+  + Allianz | Legal and Technical Lead | Darwin, Northern Territory, Australia, 800
+  + Allianz | Precertification Team Leader | Cairo, Egypt
+  + Allianz | Technical Lead_D-3451 | Pune, Maharashtra, India, 411014
+  + Allianz | Team Leader - Bancassurance Contact Center, RM Support | Greece
+  + Allianz | Platform Engineering Lead (Architecture, Reliability & Operations) | BARCELONA, Barcelona, Spain, 08005
+  + Allianz | Technical Lead_(AI Developer)D-3451 | Pune, Maharashtra, India, 411014
+  + Allianz | Technical Lead(DevOps Technologies)_3188 | India
+  + Allianz | Technical Lead Azure Databricks_3417 | Pune, Maharashtra, India
+  + Allianz | Technical Lead (Forward Deployed Engineer)_3096 | India
+  + BMW Group | Team Leader - Press Shop | Debrecen, HB, HUN, 4002
+  + BMW Group | Team Leader - Paint Shop - Night shift | Debrecen, HB, HUN, 4002
+  + BMW Group | Team Leader - Body Shop - Night shift | Debrecen, HB, HUN, 4002
+  + BMW Group | Team Leader - Energy Module | Debrecen, HB, HUN, 4002
+  + BMW Group | Team Leader - Paint Shop | Debrecen, HB, HUN, 4002
+  + BMW Group | Team Leader - Body Shop | N/A
+  + BMW Group | Team Leader - Assembly | Debrecen, HB, HUN, 4002
+  + ByteDance | Tech Lead Research Scientist, Physical AI Infra | 圣何塞
+  + ByteDance | Tech Lead Engineer, Physical AI Infrastructure | 圣何塞
+  + ByteDance | Tech Lead Engineer, Physical AI Infra | 西雅图
+  + ByteDance | Quality Team Lead, GenAI & Emerging Products - Trust and Safety | 圣保罗
+  + ByteDance | Senior Software Engineer, Distributed Storage | 圣何塞
+  + ByteDance | Engineering Lead – Financial Products (Indonesia) - Global Payment | 雅加达
+  + ByteDance | Senior Software Engineer, Storage Systems | 圣何塞
+  + ByteDance | Senior Software Engineer, Linux Kernel | 圣何塞
+
+Results saved to C:\xampp8.2\htdocs\test\career-ops\data\pipeline.md and C:\xampp8.2\htdocs\test\career-ops\data\scan-history.tsv
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+Scanning 93 companies; 10 job boards; 0 local parser; 23 skipped — no provider matched via providers
+[21:40:31] scan: 25/103 sources done
+[21:40:35] scan: 50/103 sources done
+[21:40:39] scan: 75/103 sources done
+[21:40:56] scan: 100/103 sources done
+⚠️  himalayas: Himalayas truncated at max_pages=50 (1000 jobs)
+[21:41:31] scan: 103/103 sources done
+
+::career-ops:scan-summary::
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-10-28
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     93
+Job boards scanned:    10
+Total jobs found:      15756
+Filtered by title:     15327 removed
+Filtered by age:       193 removed
+Duplicates:            190 skipped
+New offers added:      46
+Agent/WebSearch handoff: 22 companies not handled by zero-token providers
+  • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
+  • LivePerson (websearch) — site:liveperson.com/careers OR "liveperson" "Solutions" OR "AI" site:job-boards.greenhouse.io
+  • Talkdesk (websearch) — site:talkdesk.com/careers "AI" OR "Solutions Architect" OR "AI Engineer"
+  • Twilio (websearch) — site:jobs.twilio.com "AI" OR "Voice" "Solutions" OR "Architect"
+  • Dialpad (websearch) — "dialpad" "AI" "Solutions" OR "Engineer" site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com
+  • Gong (websearch) — site:gong.io/careers "AI" OR "Solutions" OR "Architect"
+  • Genesys (websearch) — site:genesys.com/careers "AI" "Solutions Architect" OR "AI Engineer"
+  • Salesforce (websearch) — site:careers.salesforce.com "Forward Deployed" OR "AI Engineer" OR "Agentforce"
+  • Langfuse (websearch) — "langfuse" careers OR jobs "engineer" OR "solutions"
+  • Cognigy (websearch) — "cognigy" careers "AI" OR "Solutions" OR "Engineer"
+  • Make.com (Celonis) (websearch) — site:make.com/en/careers OR "make.com" "engineer" OR "solutions" site:jobs.ashbyhq.com
+  • Factorial (websearch) — site:careers.factorialhr.com
+  • Revolut (websearch) — site:revolut.com/careers "Java" OR "Backend" OR "Platform" OR "Engineer"
+  • Klarna (websearch) — site:klarna.com/careers "Engineer" OR "Backend" OR "Platform"
+  • Bosch (websearch) — site:jobs.bosch.com "Java" OR "Backend" OR "Cloud"
+  • Shopify (websearch) — site:shopify.com/careers OR site:shopify.com/careers/* "Engineer" OR "Backend" OR "Platform"
+  • Aiven (websearch) — site:aiven.io/careers "Engineer" OR "Backend" OR "Platform"
+  • Zendesk (websearch) — site:careers.zendesk.com "Engineer" OR "Backend" OR "Platform"
+  • MessageBird (websearch) — site:bird.com/careers "Engineer" OR "Backend" OR "Platform"
+  • Tiqets (websearch) — site:tiqets.com/jobs "Engineer" OR "Backend" OR "Platform"
+  • Zep AI (websearch) — "Zep" "Forward Deployed" OR "Developer Relations" OR "Founding" site:workatastartup.com OR site:getzep.com
+  • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
+🟡 6 target(s) live but empty: Qonto, Lakera, Bolt, Toggl, Doist, Mistral AI
+
+New offers:
+  + Anthropic | Data Science Tech Lead Manager, Model Experience  | New York City, NY; San Francisco, CA; Seattle, WA
+  + Anthropic | Tech Lead Manager, Core Apps Data Scientist | New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA
+  + HelloFresh | Senior Backend Product Engineer, Menu Operations | Toronto, Ontario, Canada
+  + SumUp | Backend Engineer - Run & Grow | Sofia, Bulgaria
+  + SumUp | Senior Backend Engineer - Run & Grow | Berlin, Germany
+  + Lovable | Engineering Lead, Payments | Stockholm · Sweden
+  + Nortal | Senior Python Full Stack Engineer | N/A
+  + Algolia | Senior Software Engineer, Data Platform | France
+  + Nebius | Senior Software Engineer (YDB Team) | Europe
+  + Nebius | Senior Software Engineer (Agentic Search) – Web Rendering (Chromium) | Europe,  Israel
+  + Headway.co | Senior Backend Software Engineer | USA
+  + Headway.co | Senior Fullstack Software Engineer | USA
+  + ŌURA | Senior Fullstack Engineer, Commerce Mission | USA
+  + Wagmo | Senior Software Engineer LATAM | N/A
+  + Vested, Inc. | Senior Software Engineer | Anywhere in the World
+  + ITFS | Programista Fullstack | Wrocław
+  + DCG | Senior Fullstack Developer – Digital Banking | Warszawa
+  + Allianz | Technical Lead-Devops Engineer_3503 | Pune, Maharashtra, India
+  + Allianz | Digital Interactions Tech Lead & AI Intent Engineer(m/f/d) | BARCELONA, Barcelona, Spain, 08005
+  + SIGL:IO | Lead PHP Engineer | Poland
+  + iCore | PHP Developer | India
+  + Exceptionly | Senior PHP Backend Developer &#x28;Remote, Colombia&#x2f; Brazil&#x29; - Min. &# | United States
+  + Exceptionly | Senior Fullstack Software Engineer &#x28;Remote, Global&#x29; - Min. &#x24;70k&# | United States
+  + Zayo Group | Senior Software Engineer - Application Development | United States
+  + goPro Consultancy Group ltd. | Senior Full-Stack Angular &#x2f; NodeJS Web Developer - Full Remote - Contractor | United States
+  + CareMore Health | Data Engineering Lead | United States
+  + goPro Consultancy Group ltd. | &#x28;Senior&#x29; Full-Stack Developer - Full Remote | United States
+  + College Board | Lead Full Stack Engineer | United States
+  + goPro Consultancy Group ltd. | Senior MEAN Full-Stack Developer -Remote | United States
+  + Ambry Genetics | Senior Software Engineer (Platform Engineering)-Remote, USA | United States
+  + G2i | Senior Software Engineer, AI Training - United States | Canada, United States
+  + Humana | Senior Software Engineer - Workday | United States
+  + Ema | Engineering Leader | United Kingdom
+  + Caspar Health | Senior Software Engineer (all identities) - Healthcare Integrations | Germany
+  + Mindera | Fullstack Software Engineer (Node.js + React) | Brazil
+  + SIGL:IO | Senior PHP Engineer | Turkey
+  + M-KOPA | Senior Backend Engineer - Mobility | Ireland, Portugal, Spain, United Kingdom
+  + Jeeves | Senior Backend Engineer | Canada
+  + G2i | Full Stack Developer - G2i Talent Pool | N/A
+  + G2i | Backend Developer - G2i Talent Pool | N/A
+  + Jewish Federation of Detroit | Dynamics 365 CRM Technical Lead | United States
+  + Bugcrowd | Senior Full Stack Engineer | United States
+  + Affirm | Senior Software Engineer, Backend (AI Platform) | United States
+  + Coinbase | Senior Software Engineer | United States
+  + Upstart | Senior Software Engineer - Machine Learning Platform | United States
+  + Productiv Team | Backend Developer | Brazil
+
+Results saved to C:\xampp8.2\htdocs\test\career-ops\data\pipeline.md and C:\xampp8.2\htdocs\test\career-ops\data\scan-history.tsv
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+Scanning 93 companies; 10 job boards; 0 local parser; 23 skipped — no provider matched via providers
+Scanning 93 companies; 10 job boards; 0 local parser; 23 skipped — no provider matched via providers
+[11:18:28] scan: 25/103 sources done
+[11:18:31] scan: 50/103 sources done
+[11:18:35] scan: 75/103 sources done
+[11:18:46] scan: 100/103 sources done
+⚠️  himalayas: Himalayas truncated at max_pages=50 (1000 jobs)
+[11:19:23] scan: 103/103 sources done
+
+::career-ops:scan-summary::
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Portal Scan — 2026-11-01
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Companies scanned:     93
+Job boards scanned:    10
+Total jobs found:      15533
+Filtered by title:     15085 removed
+Filtered by age:       193 removed
+Duplicates:            219 skipped
+New offers added:      36
+Agent/WebSearch handoff: 22 companies not handled by zero-token providers
+  • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
+  • LivePerson (websearch) — site:liveperson.com/careers OR "liveperson" "Solutions" OR "AI" site:job-boards.greenhouse.io
+  • Talkdesk (websearch) — site:talkdesk.com/careers "AI" OR "Solutions Architect" OR "AI Engineer"
+  • Twilio (websearch) — site:jobs.twilio.com "AI" OR "Voice" "Solutions" OR "Architect"
+  • Dialpad (websearch) — "dialpad" "AI" "Solutions" OR "Engineer" site:job-boards.greenhouse.io OR site:jobs.ashbyhq.com
+  • Gong (websearch) — site:gong.io/careers "AI" OR "Solutions" OR "Architect"
+  • Genesys (websearch) — site:genesys.com/careers "AI" "Solutions Architect" OR "AI Engineer"
+  • Salesforce (websearch) — site:careers.salesforce.com "Forward Deployed" OR "AI Engineer" OR "Agentforce"
+  • Langfuse (websearch) — "langfuse" careers OR jobs "engineer" OR "solutions"
+  • Cognigy (websearch) — "cognigy" careers "AI" OR "Solutions" OR "Engineer"
+  • Make.com (Celonis) (websearch) — site:make.com/en/careers OR "make.com" "engineer" OR "solutions" site:jobs.ashbyhq.com
+  • Factorial (websearch) — site:careers.factorialhr.com
+  • Revolut (websearch) — site:revolut.com/careers "Java" OR "Backend" OR "Platform" OR "Engineer"
+  • Klarna (websearch) — site:klarna.com/careers "Engineer" OR "Backend" OR "Platform"
+  • Bosch (websearch) — site:jobs.bosch.com "Java" OR "Backend" OR "Cloud"
+  • Shopify (websearch) — site:shopify.com/careers OR site:shopify.com/careers/* "Engineer" OR "Backend" OR "Platform"
+  • Aiven (websearch) — site:aiven.io/careers "Engineer" OR "Backend" OR "Platform"
+  • Zendesk (websearch) — site:careers.zendesk.com "Engineer" OR "Backend" OR "Platform"
+  • MessageBird (websearch) — site:bird.com/careers "Engineer" OR "Backend" OR "Platform"
+  • Tiqets (websearch) — site:tiqets.com/jobs "Engineer" OR "Backend" OR "Platform"
+  • Zep AI (websearch) — "Zep" "Forward Deployed" OR "Developer Relations" OR "Founding" site:workatastartup.com OR site:getzep.com
+  • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
+🟡 6 target(s) live but empty: Mistral AI, Qonto, Lakera, Bolt, Toggl, Doist
+
+Network errors (1):
+  ✗ RemoteOK: This operation was aborted
+
+New offers:
+  + Glean | Tech Lead Manager, Product Growth | Mountain View, CA
+  + SumUp | Senior Software Engineer (Golang) - Card Acquiring | Sofia, Bulgaria
+  + Diabolocom | Full Stack Developer | Paris
+  + Fluence International, Inc. | Full-Stack Developer | Worldwide
+  + GitLab | Backend Engineer, Knowledge Graph | Anywhere in the World
+  + Thumbtack | Full-Stack Engineer, AI Platform | USA
+  + ExtraHop | Senior Software Engineer | Middleware | USA
+  + ExtraHop | Senior Software Engineer | Cloud | USA
+  + GoRecruitment | Senior Fullstack Developer | Warszawa
+  + DCG | Senior Fullstack Developer | Warszawa
+  + Allianz | Full stack Developer | Budapest, Hungary, 1087
+  + Allianz | Expert FullStack Developer | BARCELONA, Barcelona, Spain, 08005
+  + Allianz | Technical Lead(IBM i + DevOps Technologies)_3188 | India
+  + Bjak | Lead Software Engineer, AI Email App | United States
+  + Bjak | Technical Lead | Austria
+  + Bjak | Engineering Lead | Portugal
+  + CapIntel | Technical Lead, Data | Canada
+  + Bjak | Backend Engineer, AI (Agent Systems) | United Kingdom
+  + SupplyHouse.com | QA Engineer Team Lead | India
+  + Inovcorp | Programador PHP e Laravel | Brazil
+  + Bjak | Lead Software Engineer | Philippines
+  + Bjak | Technical Lead, Machine Learning | United Kingdom
+  + Canopy | Senior Full Stack Engineer | United States
+  + Webcreek | Senior Video Systems & AI Engineer – Technical Lead | Brazil
+  + Gorilla Commerce | Full Stack Developer | Philippines
+  + Bjak | Engineering Lead, AI Email App | China
+  + NVIDIA | Senior Developer Relations, AI - Security | Canada, United States
+  + Codest Ltd. Company No. 12590542, VAT number: GB363431020 | Senior Fullstack Engineer (Python+Vue.js) | Poland
+  + G2i | Remote Full Stack Developer - G2i Talent Pool | N/A
+  + Bjak | Technical Lead, AI Email App | South Korea
+  + Bjak | Senior Backend Engineer, Platform & Integrations | United Kingdom
+  + Bjak | Full Stack Engineer, AI systems | United Kingdom
+  + G2i | Remote Python Senior Software Engineer, AI Training | N/A
+  + TISTA Science and Technology Corporation | Senior Lead Full Stack Developer | United States
+  + NVIDIA | Senior Software Engineer, Cloud Platform | Canada, United States
+  + ByteDance | AI质量Tech Lead - 经营管理与平台 | 北京/杭州
+
+Results saved to C:\xampp8.2\htdocs\test\career-ops\data\pipeline.md and C:\xampp8.2\htdocs\test\career-ops\data\scan-history.tsv
+
+→ Run /career-ops pipeline to evaluate new offers.
+→ Share results and get help: https://discord.gg/8pRpHETxa4
+Scanning 93 companies; 10 job boards; 0 local parser; 23 skipped — no provider matched via providers
+[09:56:32] scan: 25/103 sources done
+The system cannot find the path specified.
+The system cannot find the path specified.
+The system cannot find the path specified.
+The system cannot find the path specified.
+The system cannot find the path specified.
+The system cannot find the path specified.
+The system cannot find the path specified.
